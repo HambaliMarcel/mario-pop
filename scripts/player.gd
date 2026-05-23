@@ -1,6 +1,7 @@
 extends CharacterBody2D
 
 const WALK_SPEED := 240.0
+const STAR_SPEED_MULT := 1.35
 const JUMP_VELOCITY := -430.0
 const GRAVITY := 980.0
 const MAX_JUMPS := 2
@@ -8,6 +9,9 @@ const COYOTE_TIME := 0.12
 const JUMP_BUFFER := 0.1
 const INVINCIBLE_TIME := 1.0
 const STEP_INTERVAL := 0.34
+const DASH_SPEED := 520.0
+const DASH_DURATION := 0.16
+const DASH_COOLDOWN := 0.75
 
 var _coyote_left := 0.0
 var _jump_buffer_left := 0.0
@@ -18,6 +22,10 @@ var _invincible_left := 0.0
 var _step_timer := 0.0
 var _pit_triggered := false
 var _left_ground := false
+var _dash_left := 0.0
+var _dash_cooldown_left := 0.0
+var _dash_direction := 0.0
+var _star_pulse := 0.0
 
 @onready var _sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var _collision: CollisionShape2D = $CollisionShape2D
@@ -48,7 +56,7 @@ func _configure_camera() -> void:
 	_camera.position_smoothing_speed = 14.0
 	_camera.limit_left = 0
 	_camera.limit_top = 0
-	_camera.limit_bottom = ViewConfig.GROUND_BOTTOM_Y + 40
+	_camera.limit_bottom = ViewConfig.GROUND_BOTTOM_Y + int(ViewConfig.CAMERA_BOTTOM_PAD)
 	_camera.limit_smoothed = true
 	_camera.drag_horizontal_enabled = false
 	_camera.drag_vertical_enabled = false
@@ -110,6 +118,8 @@ func die_in_gap() -> void:
 func receive_damage(_amount: int) -> void:
 	if _won or _invincible_left > 0.0 or GameManager.state != "playing":
 		return
+	if GameManager.is_star_power_active():
+		return
 	GameManager.take_damage(1)
 	_invincible_left = INVINCIBLE_TIME
 	_sprite.modulate = Color(1.0, 0.45, 0.45)
@@ -122,8 +132,14 @@ func _physics_process(delta: float) -> void:
 		return
 
 	_invincible_left = maxf(0.0, _invincible_left - delta)
-	if _invincible_left <= 0.0:
+	_dash_left = maxf(0.0, _dash_left - delta)
+	_dash_cooldown_left = maxf(0.0, _dash_cooldown_left - delta)
+	_star_pulse += delta * 8.0
+	if _invincible_left <= 0.0 and not GameManager.is_star_power_active():
 		_sprite.modulate = Color.WHITE
+	elif GameManager.is_star_power_active():
+		var pulse := 0.85 + sin(_star_pulse) * 0.15
+		_sprite.modulate = Color(1.0, pulse, 0.45)
 
 	var on_floor := is_on_floor()
 	if on_floor:
@@ -154,11 +170,25 @@ func _physics_process(delta: float) -> void:
 			GameManager.play_sfx("jump")
 
 	var direction := Input.get_axis("move_left", "move_right")
-	if direction != 0.0:
-		velocity.x = direction * WALK_SPEED
+	if _dash_left > 0.0:
+		velocity.x = _dash_direction * DASH_SPEED
+	elif direction != 0.0:
+		var speed := WALK_SPEED
+		if GameManager.is_star_power_active():
+			speed *= STAR_SPEED_MULT
+		velocity.x = direction * speed
 		_sprite.flip_h = direction < 0.0
 	else:
 		velocity.x = move_toward(velocity.x, 0.0, WALK_SPEED * delta * 10.0)
+
+	if Input.is_action_just_pressed("dash") and _dash_cooldown_left <= 0.0 and _dash_left <= 0.0:
+		var dash_dir := direction
+		if absf(dash_dir) < 0.05:
+			dash_dir = -1.0 if _sprite.flip_h else 1.0
+		_dash_direction = dash_dir
+		_dash_left = DASH_DURATION
+		_dash_cooldown_left = DASH_COOLDOWN
+		GameManager.play_sfx("walk")
 
 	move_and_slide()
 	_update_camera()

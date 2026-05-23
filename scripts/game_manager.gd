@@ -5,6 +5,7 @@ extends Node
 signal hp_changed(current: int, maximum: int)
 signal time_changed(seconds_left: int)
 signal score_changed(score: int, coins: int)
+signal star_power_changed(active: bool, seconds_left: float)
 signal game_won
 signal game_lost(reason: String)
 
@@ -19,6 +20,7 @@ var score: int = 0
 var coins: int = 0
 var checkpoint: Vector2 = Vector2.ZERO
 var has_checkpoint: bool = false
+var star_power_left: float = 0.0
 
 var _bgm: AudioStreamPlayer
 var _sfx: AudioStreamPlayer
@@ -58,8 +60,10 @@ func start_level() -> void:
 	coins = 0
 	checkpoint = Vector2.ZERO
 	has_checkpoint = false
+	star_power_left = 0.0
 	_restart_pending = false
 	hp_changed.emit(hp, MAX_HP)
+	star_power_changed.emit(false, 0.0)
 	time_changed.emit(ceili(time_left))
 	score_changed.emit(score, coins)
 	if not _bgm.playing:
@@ -87,7 +91,21 @@ func set_checkpoint(pos: Vector2) -> void:
 	has_checkpoint = true
 
 
+func activate_star_power(duration: float) -> void:
+	if state != "playing":
+		return
+	star_power_left = maxf(star_power_left, duration)
+	star_power_changed.emit(true, star_power_left)
+
+
+func is_star_power_active() -> bool:
+	return star_power_left > 0.0
+
+
 func _process(delta: float) -> void:
+	if star_power_left > 0.0:
+		star_power_left = maxf(0.0, star_power_left - delta)
+		star_power_changed.emit(star_power_left > 0.0, star_power_left)
 	if state != "playing":
 		return
 	time_left -= delta
@@ -97,7 +115,7 @@ func _process(delta: float) -> void:
 
 
 func take_damage(_amount: int = 1) -> void:
-	if state != "playing":
+	if state != "playing" or is_star_power_active():
 		return
 	hp = maxi(0, hp - 1)
 	hp_changed.emit(hp, MAX_HP)
