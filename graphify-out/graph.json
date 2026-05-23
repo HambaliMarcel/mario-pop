@@ -1,0 +1,1902 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "dialog_ui.json",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/macros/dialog_system/dialog_ui.json",
+      "source_location": "L1",
+      "id": "addons_terravolt_mcp_macros_dialog_system_dialog_ui_json",
+      "community": 12,
+      "norm_label": "dialog_ui.json"
+    },
+    {
+      "label": "root_type",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/macros/dialog_system/dialog_ui.json",
+      "source_location": "L2",
+      "id": "dialog_system_dialog_ui_root_type",
+      "community": 12,
+      "norm_label": "root_type"
+    },
+    {
+      "label": "layer",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/macros/dialog_system/dialog_ui.json",
+      "source_location": "L3",
+      "id": "dialog_system_dialog_ui_layer",
+      "community": 12,
+      "norm_label": "layer"
+    },
+    {
+      "label": "children",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/macros/dialog_system/dialog_ui.json",
+      "source_location": "L4",
+      "id": "dialog_system_dialog_ui_children",
+      "community": 12,
+      "norm_label": "children"
+    },
+    {
+      "label": "dialog.json",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/dialog.json",
+      "source_location": "L1",
+      "id": "addons_terravolt_mcp_presets_ui_dialog_json",
+      "community": 4,
+      "norm_label": "dialog.json"
+    },
+    {
+      "label": "root_type",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/dialog.json",
+      "source_location": "L2",
+      "id": "ui_dialog_root_type",
+      "community": 4,
+      "norm_label": "root_type"
+    },
+    {
+      "label": "type",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/dialog.json",
+      "source_location": "L3",
+      "id": "ui_dialog_type",
+      "community": 4,
+      "norm_label": "type"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/dialog.json",
+      "source_location": "L4",
+      "id": "ui_dialog_name",
+      "community": 4,
+      "norm_label": "name"
+    },
+    {
+      "label": "anchors",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/dialog.json",
+      "source_location": "L5",
+      "id": "ui_dialog_anchors",
+      "community": 4,
+      "norm_label": "anchors"
+    },
+    {
+      "label": "children",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/dialog.json",
+      "source_location": "L6",
+      "id": "ui_dialog_children",
+      "community": 4,
+      "norm_label": "children"
+    },
+    {
+      "label": "hud.json",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/hud.json",
+      "source_location": "L1",
+      "id": "addons_terravolt_mcp_presets_ui_hud_json",
+      "community": 5,
+      "norm_label": "hud.json"
+    },
+    {
+      "label": "root_type",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/hud.json",
+      "source_location": "L2",
+      "id": "ui_hud_root_type",
+      "community": 5,
+      "norm_label": "root_type"
+    },
+    {
+      "label": "type",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/hud.json",
+      "source_location": "L3",
+      "id": "ui_hud_type",
+      "community": 5,
+      "norm_label": "type"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/hud.json",
+      "source_location": "L4",
+      "id": "ui_hud_name",
+      "community": 5,
+      "norm_label": "name"
+    },
+    {
+      "label": "anchors",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/hud.json",
+      "source_location": "L5",
+      "id": "ui_hud_anchors",
+      "community": 5,
+      "norm_label": "anchors"
+    },
+    {
+      "label": "children",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/hud.json",
+      "source_location": "L6",
+      "id": "ui_hud_children",
+      "community": 5,
+      "norm_label": "children"
+    },
+    {
+      "label": "inventory.json",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/inventory.json",
+      "source_location": "L1",
+      "id": "addons_terravolt_mcp_presets_ui_inventory_json",
+      "community": 6,
+      "norm_label": "inventory.json"
+    },
+    {
+      "label": "root_type",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/inventory.json",
+      "source_location": "L2",
+      "id": "ui_inventory_root_type",
+      "community": 6,
+      "norm_label": "root_type"
+    },
+    {
+      "label": "type",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/inventory.json",
+      "source_location": "L3",
+      "id": "ui_inventory_type",
+      "community": 6,
+      "norm_label": "type"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/inventory.json",
+      "source_location": "L4",
+      "id": "ui_inventory_name",
+      "community": 6,
+      "norm_label": "name"
+    },
+    {
+      "label": "anchors",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/inventory.json",
+      "source_location": "L5",
+      "id": "ui_inventory_anchors",
+      "community": 6,
+      "norm_label": "anchors"
+    },
+    {
+      "label": "children",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/inventory.json",
+      "source_location": "L6",
+      "id": "ui_inventory_children",
+      "community": 6,
+      "norm_label": "children"
+    },
+    {
+      "label": "loading.json",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/loading.json",
+      "source_location": "L1",
+      "id": "addons_terravolt_mcp_presets_ui_loading_json",
+      "community": 7,
+      "norm_label": "loading.json"
+    },
+    {
+      "label": "root_type",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/loading.json",
+      "source_location": "L2",
+      "id": "ui_loading_root_type",
+      "community": 7,
+      "norm_label": "root_type"
+    },
+    {
+      "label": "type",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/loading.json",
+      "source_location": "L3",
+      "id": "ui_loading_type",
+      "community": 7,
+      "norm_label": "type"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/loading.json",
+      "source_location": "L4",
+      "id": "ui_loading_name",
+      "community": 7,
+      "norm_label": "name"
+    },
+    {
+      "label": "anchors",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/loading.json",
+      "source_location": "L5",
+      "id": "ui_loading_anchors",
+      "community": 7,
+      "norm_label": "anchors"
+    },
+    {
+      "label": "children",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/loading.json",
+      "source_location": "L6",
+      "id": "ui_loading_children",
+      "community": 7,
+      "norm_label": "children"
+    },
+    {
+      "label": "pause.json",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/pause.json",
+      "source_location": "L1",
+      "id": "addons_terravolt_mcp_presets_ui_pause_json",
+      "community": 8,
+      "norm_label": "pause.json"
+    },
+    {
+      "label": "root_type",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/pause.json",
+      "source_location": "L2",
+      "id": "ui_pause_root_type",
+      "community": 8,
+      "norm_label": "root_type"
+    },
+    {
+      "label": "type",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/pause.json",
+      "source_location": "L3",
+      "id": "ui_pause_type",
+      "community": 8,
+      "norm_label": "type"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/pause.json",
+      "source_location": "L4",
+      "id": "ui_pause_name",
+      "community": 8,
+      "norm_label": "name"
+    },
+    {
+      "label": "anchors",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/pause.json",
+      "source_location": "L5",
+      "id": "ui_pause_anchors",
+      "community": 8,
+      "norm_label": "anchors"
+    },
+    {
+      "label": "children",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/pause.json",
+      "source_location": "L6",
+      "id": "ui_pause_children",
+      "community": 8,
+      "norm_label": "children"
+    },
+    {
+      "label": "settings.json",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/settings.json",
+      "source_location": "L1",
+      "id": "addons_terravolt_mcp_presets_ui_settings_json",
+      "community": 10,
+      "norm_label": "settings.json"
+    },
+    {
+      "label": "root_type",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/settings.json",
+      "source_location": "L2",
+      "id": "ui_settings_root_type",
+      "community": 10,
+      "norm_label": "root_type"
+    },
+    {
+      "label": "type",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/settings.json",
+      "source_location": "L3",
+      "id": "ui_settings_type",
+      "community": 10,
+      "norm_label": "type"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/settings.json",
+      "source_location": "L4",
+      "id": "ui_settings_name",
+      "community": 10,
+      "norm_label": "name"
+    },
+    {
+      "label": "anchors",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/settings.json",
+      "source_location": "L5",
+      "id": "ui_settings_anchors",
+      "community": 10,
+      "norm_label": "anchors"
+    },
+    {
+      "label": "children",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/settings.json",
+      "source_location": "L6",
+      "id": "ui_settings_children",
+      "community": 10,
+      "norm_label": "children"
+    },
+    {
+      "label": "title.json",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/title.json",
+      "source_location": "L1",
+      "id": "addons_terravolt_mcp_presets_ui_title_json",
+      "community": 9,
+      "norm_label": "title.json"
+    },
+    {
+      "label": "root_type",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/title.json",
+      "source_location": "L2",
+      "id": "ui_title_root_type",
+      "community": 9,
+      "norm_label": "root_type"
+    },
+    {
+      "label": "type",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/title.json",
+      "source_location": "L3",
+      "id": "ui_title_type",
+      "community": 9,
+      "norm_label": "type"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/title.json",
+      "source_location": "L4",
+      "id": "ui_title_name",
+      "community": 9,
+      "norm_label": "name"
+    },
+    {
+      "label": "anchors",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/title.json",
+      "source_location": "L5",
+      "id": "ui_title_anchors",
+      "community": 9,
+      "norm_label": "anchors"
+    },
+    {
+      "label": "children",
+      "file_type": "code",
+      "source_file": "addons/terravolt_mcp/presets/ui/title.json",
+      "source_location": "L6",
+      "id": "ui_title_children",
+      "community": 9,
+      "norm_label": "children"
+    },
+    {
+      "label": "generate-sfx.mjs",
+      "file_type": "code",
+      "source_file": "tools/generate-sfx.mjs",
+      "source_location": "L1",
+      "id": "tools_generate_sfx_mjs",
+      "community": 11,
+      "norm_label": "generate-sfx.mjs"
+    },
+    {
+      "label": "outDir",
+      "file_type": "code",
+      "source_file": "tools/generate-sfx.mjs",
+      "source_location": "L5",
+      "id": "tools_generate_sfx_outdir",
+      "community": 11,
+      "norm_label": "outdir"
+    },
+    {
+      "label": "writeWav()",
+      "file_type": "code",
+      "source_file": "tools/generate-sfx.mjs",
+      "source_location": "L7",
+      "id": "tools_generate_sfx_writewav",
+      "community": 11,
+      "norm_label": "writewav()"
+    },
+    {
+      "label": "writeFallWav()",
+      "file_type": "code",
+      "source_file": "tools/generate-sfx.mjs",
+      "source_location": "L34",
+      "id": "tools_generate_sfx_writefallwav",
+      "community": 11,
+      "norm_label": "writefallwav()"
+    },
+    {
+      "label": "writeWalkWav()",
+      "file_type": "code",
+      "source_file": "tools/generate-sfx.mjs",
+      "source_location": "L63",
+      "id": "tools_generate_sfx_writewalkwav",
+      "community": 11,
+      "norm_label": "writewalkwav()"
+    },
+    {
+      "label": "mcp-enhance-laminer.mjs",
+      "file_type": "code",
+      "source_file": "tools/mcp-enhance-laminer.mjs",
+      "source_location": "L1",
+      "id": "tools_mcp_enhance_laminer_mjs",
+      "community": 3,
+      "norm_label": "mcp-enhance-laminer.mjs"
+    },
+    {
+      "label": "mcp-enhance-mario-pop.mjs",
+      "file_type": "code",
+      "source_file": "tools/mcp-enhance-mario-pop.mjs",
+      "source_location": "L1",
+      "id": "tools_mcp_enhance_mario_pop_mjs",
+      "community": 3,
+      "norm_label": "mcp-enhance-mario-pop.mjs"
+    },
+    {
+      "label": "projectRoot",
+      "file_type": "code",
+      "source_file": "tools/mcp-enhance-mario-pop.mjs",
+      "source_location": "L11",
+      "id": "tools_mcp_enhance_mario_pop_projectroot",
+      "community": 3,
+      "norm_label": "projectroot"
+    },
+    {
+      "label": "env",
+      "file_type": "code",
+      "source_file": "tools/mcp-enhance-mario-pop.mjs",
+      "source_location": "L14",
+      "id": "tools_mcp_enhance_mario_pop_env",
+      "community": 3,
+      "norm_label": "env"
+    },
+    {
+      "label": "unwrap()",
+      "file_type": "code",
+      "source_file": "tools/mcp-enhance-mario-pop.mjs",
+      "source_location": "L24",
+      "id": "tools_mcp_enhance_mario_pop_unwrap",
+      "community": 3,
+      "norm_label": "unwrap()"
+    },
+    {
+      "label": "call()",
+      "file_type": "code",
+      "source_file": "tools/mcp-enhance-mario-pop.mjs",
+      "source_location": "L29",
+      "id": "tools_mcp_enhance_mario_pop_call",
+      "community": 3,
+      "norm_label": "call()"
+    },
+    {
+      "label": "readText()",
+      "file_type": "code",
+      "source_file": "tools/mcp-enhance-mario-pop.mjs",
+      "source_location": "L36",
+      "id": "tools_mcp_enhance_mario_pop_readtext",
+      "community": 3,
+      "norm_label": "readtext()"
+    },
+    {
+      "label": "writeCoinSfx()",
+      "file_type": "code",
+      "source_file": "tools/mcp-enhance-mario-pop.mjs",
+      "source_location": "L40",
+      "id": "tools_mcp_enhance_mario_pop_writecoinsfx",
+      "community": 3,
+      "norm_label": "writecoinsfx()"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "tools/mcp-enhance-mario-pop.mjs",
+      "source_location": "L128",
+      "id": "tools_mcp_enhance_mario_pop_main",
+      "community": 3,
+      "norm_label": "main()"
+    },
+    {
+      "label": "mcp-improve-game.mjs",
+      "file_type": "code",
+      "source_file": "tools/mcp-improve-game.mjs",
+      "source_location": "L1",
+      "id": "tools_mcp_improve_game_mjs",
+      "community": 1,
+      "norm_label": "mcp-improve-game.mjs"
+    },
+    {
+      "label": "mcp-improve-mario-pop.mjs",
+      "file_type": "code",
+      "source_file": "tools/mcp-improve-mario-pop.mjs",
+      "source_location": "L1",
+      "id": "tools_mcp_improve_mario_pop_mjs",
+      "community": 1,
+      "norm_label": "mcp-improve-mario-pop.mjs"
+    },
+    {
+      "label": "projectRoot",
+      "file_type": "code",
+      "source_file": "tools/mcp-improve-mario-pop.mjs",
+      "source_location": "L11",
+      "id": "tools_mcp_improve_mario_pop_projectroot",
+      "community": 1,
+      "norm_label": "projectroot"
+    },
+    {
+      "label": "env",
+      "file_type": "code",
+      "source_file": "tools/mcp-improve-mario-pop.mjs",
+      "source_location": "L14",
+      "id": "tools_mcp_improve_mario_pop_env",
+      "community": 1,
+      "norm_label": "env"
+    },
+    {
+      "label": "unwrap()",
+      "file_type": "code",
+      "source_file": "tools/mcp-improve-mario-pop.mjs",
+      "source_location": "L24",
+      "id": "tools_mcp_improve_mario_pop_unwrap",
+      "community": 1,
+      "norm_label": "unwrap()"
+    },
+    {
+      "label": "call()",
+      "file_type": "code",
+      "source_file": "tools/mcp-improve-mario-pop.mjs",
+      "source_location": "L29",
+      "id": "tools_mcp_improve_mario_pop_call",
+      "community": 1,
+      "norm_label": "call()"
+    },
+    {
+      "label": "readText()",
+      "file_type": "code",
+      "source_file": "tools/mcp-improve-mario-pop.mjs",
+      "source_location": "L36",
+      "id": "tools_mcp_improve_mario_pop_readtext",
+      "community": 1,
+      "norm_label": "readtext()"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "tools/mcp-improve-mario-pop.mjs",
+      "source_location": "L40",
+      "id": "tools_mcp_improve_mario_pop_main",
+      "community": 1,
+      "norm_label": "main()"
+    },
+    {
+      "label": "project_paths.mjs",
+      "file_type": "code",
+      "source_file": "tools/project_paths.mjs",
+      "source_location": "L1",
+      "id": "tools_project_paths_mjs",
+      "community": 1,
+      "norm_label": "project_paths.mjs"
+    },
+    {
+      "label": "CANDIDATES",
+      "file_type": "code",
+      "source_file": "tools/project_paths.mjs",
+      "source_location": "L11",
+      "id": "tools_project_paths_candidates",
+      "community": 1,
+      "norm_label": "candidates"
+    },
+    {
+      "label": "hasProjectGodot()",
+      "file_type": "code",
+      "source_file": "tools/project_paths.mjs",
+      "source_location": "L18",
+      "id": "tools_project_paths_hasprojectgodot",
+      "community": 1,
+      "norm_label": "hasprojectgodot()"
+    },
+    {
+      "label": "resolveMarioPopProject()",
+      "file_type": "code",
+      "source_file": "tools/project_paths.mjs",
+      "source_location": "L25",
+      "id": "tools_project_paths_resolvemariopopproject",
+      "community": 1,
+      "norm_label": "resolvemariopopproject()"
+    },
+    {
+      "label": "marioPopAsset()",
+      "file_type": "code",
+      "source_file": "tools/project_paths.mjs",
+      "source_location": "L34",
+      "id": "tools_project_paths_mariopopasset",
+      "community": 1,
+      "norm_label": "mariopopasset()"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "readme_md",
+      "community": 2,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "Mario Pop",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "mario_pop_readme_mario_pop",
+      "community": 2,
+      "norm_label": "mario pop"
+    },
+    {
+      "label": "Requirements",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L5",
+      "id": "mario_pop_readme_requirements",
+      "community": 2,
+      "norm_label": "requirements"
+    },
+    {
+      "label": "Quick start",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L10",
+      "id": "mario_pop_readme_quick_start",
+      "community": 2,
+      "norm_label": "quick start"
+    },
+    {
+      "label": "Project layout",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L16",
+      "id": "mario_pop_readme_project_layout",
+      "community": 2,
+      "norm_label": "project layout"
+    },
+    {
+      "label": "AI dev tooling",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L26",
+      "id": "mario_pop_readme_ai_dev_tooling",
+      "community": 2,
+      "norm_label": "ai dev tooling"
+    },
+    {
+      "label": "Graphify",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L30",
+      "id": "mario_pop_readme_graphify",
+      "community": 2,
+      "norm_label": "graphify"
+    },
+    {
+      "label": "code:bash (graphify update .)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L32",
+      "id": "mario_pop_readme_codeblock_1",
+      "community": 2,
+      "norm_label": "code:bash (graphify update .)"
+    },
+    {
+      "label": "GitNexus",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L40",
+      "id": "mario_pop_readme_gitnexus",
+      "community": 2,
+      "norm_label": "gitnexus"
+    },
+    {
+      "label": "code:bash (npx gitnexus analyze)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L42",
+      "id": "mario_pop_readme_codeblock_2",
+      "community": 2,
+      "norm_label": "code:bash (npx gitnexus analyze)"
+    },
+    {
+      "label": "License",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L49",
+      "id": "mario_pop_readme_license",
+      "community": 2,
+      "norm_label": "license"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L1",
+      "id": "addons_terravolt_mcp_readme_md",
+      "community": 0,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "Terravolt MCP \u2014 Godot 4 addon",
+      "file_type": "document",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L1",
+      "id": "terravolt_mcp_readme_terravolt_mcp_godot_4_addon",
+      "community": 0,
+      "norm_label": "terravolt mcp \u2014 godot 4 addon"
+    },
+    {
+      "label": "Requirements",
+      "file_type": "document",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L19",
+      "id": "terravolt_mcp_readme_requirements",
+      "community": 0,
+      "norm_label": "requirements"
+    },
+    {
+      "label": "Link into a Godot dev project",
+      "file_type": "document",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L26",
+      "id": "terravolt_mcp_readme_link_into_a_godot_dev_project",
+      "community": 0,
+      "norm_label": "link into a godot dev project"
+    },
+    {
+      "label": "code:bash (npm run addon:link)",
+      "file_type": "document",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L35",
+      "id": "terravolt_mcp_readme_codeblock_1",
+      "community": 0,
+      "norm_label": "code:bash (npm run addon:link)"
+    },
+    {
+      "label": "code:bash (npm run addon:link -- --force)",
+      "file_type": "document",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L41",
+      "id": "terravolt_mcp_readme_codeblock_2",
+      "community": 0,
+      "norm_label": "code:bash (npm run addon:link -- --force)"
+    },
+    {
+      "label": "code:bash (npm run addon:unlink)",
+      "file_type": "document",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L47",
+      "id": "terravolt_mcp_readme_codeblock_3",
+      "community": 0,
+      "norm_label": "code:bash (npm run addon:unlink)"
+    },
+    {
+      "label": "Editor usage",
+      "file_type": "document",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L51",
+      "id": "terravolt_mcp_readme_editor_usage",
+      "community": 0,
+      "norm_label": "editor usage"
+    },
+    {
+      "label": "Phase map",
+      "file_type": "document",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L57",
+      "id": "terravolt_mcp_readme_phase_map",
+      "community": 0,
+      "norm_label": "phase map"
+    },
+    {
+      "label": "Files",
+      "file_type": "document",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L68",
+      "id": "terravolt_mcp_readme_files",
+      "community": 0,
+      "norm_label": "files"
+    },
+    {
+      "label": "Headless driver notes",
+      "file_type": "document",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L82",
+      "id": "terravolt_mcp_readme_headless_driver_notes",
+      "community": 0,
+      "norm_label": "headless driver notes"
+    },
+    {
+      "label": "Automated tests",
+      "file_type": "document",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L92",
+      "id": "terravolt_mcp_readme_automated_tests",
+      "community": 0,
+      "norm_label": "automated tests"
+    },
+    {
+      "label": "Operational constants",
+      "file_type": "document",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L103",
+      "id": "terravolt_mcp_readme_operational_constants",
+      "community": 0,
+      "norm_label": "operational constants"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/macros/dialog_system/dialog_ui.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_macros_dialog_system_dialog_ui_json",
+      "target": "dialog_system_dialog_ui_root_type",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/macros/dialog_system/dialog_ui.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_macros_dialog_system_dialog_ui_json",
+      "target": "dialog_system_dialog_ui_layer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/macros/dialog_system/dialog_ui.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_macros_dialog_system_dialog_ui_json",
+      "target": "dialog_system_dialog_ui_children",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/dialog.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_dialog_json",
+      "target": "ui_dialog_root_type",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/dialog.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_dialog_json",
+      "target": "ui_dialog_type",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/dialog.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_dialog_json",
+      "target": "ui_dialog_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/dialog.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_dialog_json",
+      "target": "ui_dialog_anchors",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/dialog.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_dialog_json",
+      "target": "ui_dialog_children",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/hud.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_hud_json",
+      "target": "ui_hud_root_type",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/hud.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_hud_json",
+      "target": "ui_hud_type",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/hud.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_hud_json",
+      "target": "ui_hud_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/hud.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_hud_json",
+      "target": "ui_hud_anchors",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/hud.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_hud_json",
+      "target": "ui_hud_children",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/inventory.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_inventory_json",
+      "target": "ui_inventory_root_type",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/inventory.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_inventory_json",
+      "target": "ui_inventory_type",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/inventory.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_inventory_json",
+      "target": "ui_inventory_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/inventory.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_inventory_json",
+      "target": "ui_inventory_anchors",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/inventory.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_inventory_json",
+      "target": "ui_inventory_children",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/loading.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_loading_json",
+      "target": "ui_loading_root_type",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/loading.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_loading_json",
+      "target": "ui_loading_type",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/loading.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_loading_json",
+      "target": "ui_loading_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/loading.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_loading_json",
+      "target": "ui_loading_anchors",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/loading.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_loading_json",
+      "target": "ui_loading_children",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/pause.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_pause_json",
+      "target": "ui_pause_root_type",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/pause.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_pause_json",
+      "target": "ui_pause_type",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/pause.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_pause_json",
+      "target": "ui_pause_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/pause.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_pause_json",
+      "target": "ui_pause_anchors",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/pause.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_pause_json",
+      "target": "ui_pause_children",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/settings.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_settings_json",
+      "target": "ui_settings_root_type",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/settings.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_settings_json",
+      "target": "ui_settings_type",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/settings.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_settings_json",
+      "target": "ui_settings_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/settings.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_settings_json",
+      "target": "ui_settings_anchors",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/settings.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_settings_json",
+      "target": "ui_settings_children",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/title.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_title_json",
+      "target": "ui_title_root_type",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/title.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_title_json",
+      "target": "ui_title_type",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/title.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_title_json",
+      "target": "ui_title_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/title.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_title_json",
+      "target": "ui_title_anchors",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/presets/ui/title.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_presets_ui_title_json",
+      "target": "ui_title_children",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/generate-sfx.mjs",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "tools_generate_sfx_mjs",
+      "target": "tools_generate_sfx_outdir",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/generate-sfx.mjs",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tools_generate_sfx_mjs",
+      "target": "tools_generate_sfx_writewav",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/generate-sfx.mjs",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "tools_generate_sfx_mjs",
+      "target": "tools_generate_sfx_writefallwav",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/generate-sfx.mjs",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "tools_generate_sfx_mjs",
+      "target": "tools_generate_sfx_writewalkwav",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-enhance-laminer.mjs",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "tools_mcp_enhance_laminer_mjs",
+      "target": "tools_mcp_enhance_mario_pop_mjs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-enhance-mario-pop.mjs",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "tools_mcp_enhance_mario_pop_mjs",
+      "target": "tools_project_paths_mjs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-enhance-mario-pop.mjs",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "tools_mcp_enhance_mario_pop_mjs",
+      "target": "tools_project_paths_mariopopasset",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-enhance-mario-pop.mjs",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "tools_mcp_enhance_mario_pop_mjs",
+      "target": "tools_project_paths_resolvemariopopproject",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-enhance-mario-pop.mjs",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "tools_mcp_enhance_mario_pop_mjs",
+      "target": "tools_mcp_enhance_mario_pop_projectroot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-enhance-mario-pop.mjs",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "tools_mcp_enhance_mario_pop_mjs",
+      "target": "tools_mcp_enhance_mario_pop_env",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-enhance-mario-pop.mjs",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "tools_mcp_enhance_mario_pop_mjs",
+      "target": "tools_mcp_enhance_mario_pop_unwrap",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-enhance-mario-pop.mjs",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "tools_mcp_enhance_mario_pop_mjs",
+      "target": "tools_mcp_enhance_mario_pop_call",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-enhance-mario-pop.mjs",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "tools_mcp_enhance_mario_pop_mjs",
+      "target": "tools_mcp_enhance_mario_pop_readtext",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-enhance-mario-pop.mjs",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "tools_mcp_enhance_mario_pop_mjs",
+      "target": "tools_mcp_enhance_mario_pop_writecoinsfx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-enhance-mario-pop.mjs",
+      "source_location": "L128",
+      "weight": 1.0,
+      "source": "tools_mcp_enhance_mario_pop_mjs",
+      "target": "tools_mcp_enhance_mario_pop_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-enhance-mario-pop.mjs",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "tools_mcp_enhance_mario_pop_call",
+      "target": "tools_mcp_enhance_mario_pop_unwrap",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-enhance-mario-pop.mjs",
+      "source_location": "L141",
+      "weight": 1.0,
+      "source": "tools_mcp_enhance_mario_pop_main",
+      "target": "tools_mcp_enhance_mario_pop_call",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-enhance-mario-pop.mjs",
+      "source_location": "L153",
+      "weight": 1.0,
+      "source": "tools_mcp_enhance_mario_pop_main",
+      "target": "tools_mcp_enhance_mario_pop_readtext",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-enhance-mario-pop.mjs",
+      "source_location": "L129",
+      "weight": 1.0,
+      "source": "tools_mcp_enhance_mario_pop_main",
+      "target": "tools_mcp_enhance_mario_pop_writecoinsfx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tools/mcp-enhance-mario-pop.mjs",
+      "source_location": "L146",
+      "weight": 1.0,
+      "source": "tools_mcp_enhance_mario_pop_main",
+      "target": "tools_project_paths_mariopopasset"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-improve-game.mjs",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "tools_mcp_improve_game_mjs",
+      "target": "tools_mcp_improve_mario_pop_mjs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-improve-mario-pop.mjs",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "tools_mcp_improve_mario_pop_mjs",
+      "target": "tools_project_paths_mjs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-improve-mario-pop.mjs",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "tools_mcp_improve_mario_pop_mjs",
+      "target": "tools_project_paths_mariopopasset",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-improve-mario-pop.mjs",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "tools_mcp_improve_mario_pop_mjs",
+      "target": "tools_project_paths_resolvemariopopproject",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-improve-mario-pop.mjs",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "tools_mcp_improve_mario_pop_mjs",
+      "target": "tools_mcp_improve_mario_pop_projectroot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-improve-mario-pop.mjs",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "tools_mcp_improve_mario_pop_mjs",
+      "target": "tools_mcp_improve_mario_pop_env",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-improve-mario-pop.mjs",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "tools_mcp_improve_mario_pop_mjs",
+      "target": "tools_mcp_improve_mario_pop_unwrap",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-improve-mario-pop.mjs",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "tools_mcp_improve_mario_pop_mjs",
+      "target": "tools_mcp_improve_mario_pop_call",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-improve-mario-pop.mjs",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "tools_mcp_improve_mario_pop_mjs",
+      "target": "tools_mcp_improve_mario_pop_readtext",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-improve-mario-pop.mjs",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "tools_mcp_improve_mario_pop_mjs",
+      "target": "tools_mcp_improve_mario_pop_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-improve-mario-pop.mjs",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "tools_mcp_improve_mario_pop_call",
+      "target": "tools_mcp_improve_mario_pop_unwrap",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-improve-mario-pop.mjs",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "tools_mcp_improve_mario_pop_main",
+      "target": "tools_mcp_improve_mario_pop_call",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/mcp-improve-mario-pop.mjs",
+      "source_location": "L103",
+      "weight": 1.0,
+      "source": "tools_mcp_improve_mario_pop_main",
+      "target": "tools_mcp_improve_mario_pop_readtext",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "tools/mcp-improve-mario-pop.mjs",
+      "source_location": "L70",
+      "weight": 1.0,
+      "source": "tools_mcp_improve_mario_pop_main",
+      "target": "tools_project_paths_mariopopasset"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/project_paths.mjs",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "tools_project_paths_mjs",
+      "target": "tools_project_paths_candidates",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/project_paths.mjs",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "tools_project_paths_mjs",
+      "target": "tools_project_paths_hasprojectgodot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/project_paths.mjs",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "tools_project_paths_mjs",
+      "target": "tools_project_paths_resolvemariopopproject",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/project_paths.mjs",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "tools_project_paths_mjs",
+      "target": "tools_project_paths_mariopopasset",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/project_paths.mjs",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "tools_project_paths_resolvemariopopproject",
+      "target": "tools_project_paths_hasprojectgodot",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/project_paths.mjs",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "tools_project_paths_mariopopasset",
+      "target": "tools_project_paths_resolvemariopopproject",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "readme_md",
+      "target": "mario_pop_readme_mario_pop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "mario_pop_readme_mario_pop",
+      "target": "mario_pop_readme_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "mario_pop_readme_mario_pop",
+      "target": "mario_pop_readme_quick_start",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "mario_pop_readme_mario_pop",
+      "target": "mario_pop_readme_project_layout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "mario_pop_readme_mario_pop",
+      "target": "mario_pop_readme_ai_dev_tooling",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "mario_pop_readme_mario_pop",
+      "target": "mario_pop_readme_license",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "mario_pop_readme_ai_dev_tooling",
+      "target": "mario_pop_readme_graphify",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "mario_pop_readme_ai_dev_tooling",
+      "target": "mario_pop_readme_gitnexus",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "mario_pop_readme_graphify",
+      "target": "mario_pop_readme_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "mario_pop_readme_gitnexus",
+      "target": "mario_pop_readme_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "addons_terravolt_mcp_readme_md",
+      "target": "terravolt_mcp_readme_terravolt_mcp_godot_4_addon",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "terravolt_mcp_readme_terravolt_mcp_godot_4_addon",
+      "target": "terravolt_mcp_readme_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "terravolt_mcp_readme_terravolt_mcp_godot_4_addon",
+      "target": "terravolt_mcp_readme_link_into_a_godot_dev_project",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "terravolt_mcp_readme_terravolt_mcp_godot_4_addon",
+      "target": "terravolt_mcp_readme_editor_usage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "terravolt_mcp_readme_terravolt_mcp_godot_4_addon",
+      "target": "terravolt_mcp_readme_phase_map",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "terravolt_mcp_readme_terravolt_mcp_godot_4_addon",
+      "target": "terravolt_mcp_readme_files",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "terravolt_mcp_readme_terravolt_mcp_godot_4_addon",
+      "target": "terravolt_mcp_readme_headless_driver_notes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L92",
+      "weight": 1.0,
+      "source": "terravolt_mcp_readme_terravolt_mcp_godot_4_addon",
+      "target": "terravolt_mcp_readme_automated_tests",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L103",
+      "weight": 1.0,
+      "source": "terravolt_mcp_readme_terravolt_mcp_godot_4_addon",
+      "target": "terravolt_mcp_readme_operational_constants",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "terravolt_mcp_readme_link_into_a_godot_dev_project",
+      "target": "terravolt_mcp_readme_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "terravolt_mcp_readme_link_into_a_godot_dev_project",
+      "target": "terravolt_mcp_readme_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "addons/terravolt_mcp/README.md",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "terravolt_mcp_readme_link_into_a_godot_dev_project",
+      "target": "terravolt_mcp_readme_codeblock_3",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}

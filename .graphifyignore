@@ -1,0 +1,8 @@
+.godot/
+android/
+graphify-out/cache/
+.git/
+.gitnexus/
+addons/terravolt_mcp/_generated/
+assets/kenney_platformer/Tilesheet/
+assets/kenney_platformer/Sample*.png

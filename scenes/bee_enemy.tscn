@@ -1,0 +1,25 @@
+[gd_scene load_steps=3 format=3 uid="uid://bee_enemy01"]
+
+[ext_resource type="Script" path="res://scripts/patrol_enemy.gd" id="1"]
+
+[sub_resource type="RectangleShape2D" id="RectShape_bee"]
+size = Vector2(48, 36)
+
+[node name="BeeEnemy" type="Node2D"]
+script = ExtResource("1")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(0, -20)
+scale = Vector2(0.5, 0.5)
+centered = true
+texture_filter = 0
+
+[node name="Hitbox" type="Area2D" parent="."]
+collision_layer = 4
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox"]
+position = Vector2(0, -18)
+shape = SubResource("RectShape_bee")
+
+[connection signal="body_entered" from="Hitbox" to="." method="_on_hitbox_body_entered"]
