@@ -14,12 +14,18 @@ size = Vector2(56, 130)
 [node name="MarioLevel" type="Node2D" unique_id=240192861]
 script = ExtResource("1_level")
 
+[node name="SkyFill" type="ColorRect" parent="."]
+z_index = -100
+offset_right = 3840.0
+offset_bottom = 576.0
+color = Color(0.529, 0.808, 0.922, 1)
+
 [node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=1550827645]
 scroll_ignore_camera_zoom = true
 
 [node name="FarLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1636469395]
 motion_scale = Vector2(0.12, 0)
-motion_mirroring = Vector2(1024, 0)
+motion_mirroring = Vector2(3840, 0)
 
 [node name="FarA" type="Sprite2D" parent="ParallaxBackground/FarLayer" unique_id=1747879390]
 modulate = Color(1, 1, 1, 0.85)
@@ -29,47 +35,47 @@ centered = false
 
 [node name="FarB" type="Sprite2D" parent="ParallaxBackground/FarLayer" unique_id=307324364]
 modulate = Color(1, 1, 1, 0.85)
-position = Vector2(1024, 40)
+position = Vector2(1024, -24)
 texture = ExtResource("4_bg_far")
 centered = false
 
 [node name="FarC" type="Sprite2D" parent="ParallaxBackground/FarLayer" unique_id=2133645324]
 modulate = Color(1, 1, 1, 0.85)
-position = Vector2(2048, 40)
+position = Vector2(2048, -24)
 texture = ExtResource("4_bg_far")
 centered = false
 
 [node name="FarD" type="Sprite2D" parent="ParallaxBackground/FarLayer" unique_id=172481087]
 modulate = Color(1, 1, 1, 0.85)
-position = Vector2(3072, 40)
+position = Vector2(3072, -24)
 texture = ExtResource("4_bg_far")
 centered = false
 
 [node name="MidLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=493212472]
 motion_scale = Vector2(0.28, 0)
-motion_mirroring = Vector2(1024, 0)
+motion_mirroring = Vector2(3840, 0)
 
 [node name="MidA" type="Sprite2D" parent="ParallaxBackground/MidLayer" unique_id=742037033]
-modulate = Color(1, 1, 1, 0.75)
-position = Vector2(0, 288)
+modulate = Color(1, 1, 1, 0.55)
+position = Vector2(0, 320)
 texture = ExtResource("5_bg_mid")
 centered = false
 
 [node name="MidB" type="Sprite2D" parent="ParallaxBackground/MidLayer" unique_id=50496383]
-modulate = Color(1, 1, 1, 0.75)
-position = Vector2(1024, 280)
+modulate = Color(1, 1, 1, 0.55)
+position = Vector2(1024, 320)
 texture = ExtResource("5_bg_mid")
 centered = false
 
 [node name="MidC" type="Sprite2D" parent="ParallaxBackground/MidLayer" unique_id=998111893]
-modulate = Color(1, 1, 1, 0.75)
-position = Vector2(2048, 280)
+modulate = Color(1, 1, 1, 0.55)
+position = Vector2(2048, 320)
 texture = ExtResource("5_bg_mid")
 centered = false
 
 [node name="MidD" type="Sprite2D" parent="ParallaxBackground/MidLayer" unique_id=1036517959]
-modulate = Color(1, 1, 1, 0.75)
-position = Vector2(3072, 280)
+modulate = Color(1, 1, 1, 0.55)
+position = Vector2(3072, 320)
 texture = ExtResource("5_bg_mid")
 centered = false
 
@@ -109,7 +115,7 @@ theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 3
 theme_override_font_sizes/font_size = 14
-text = "Reach the flag!  A/D move  |  Space jump (x2)  |  Stomp bees (+100)  |  Blue flags = checkpoint  |  R restart"
+text = "Reach the flag!  A/D move  |  Space jump (x2)  |  Shift dash  |  Stomp bees (+100)  |  R restart"
 
 [node name="TimerLabel" type="Label" parent="HUD" unique_id=1468117203]
 offset_left = 16.0
@@ -183,12 +189,13 @@ text = "Game Over"
 horizontal_alignment = 1
 
 [node name="CreditsLabel" type="Label" parent="HUD" unique_id=341427927]
-offset_left = 16.0
-offset_top = 692.0
-offset_right = 760.0
-offset_bottom = 712.0
-theme_override_colors/font_color = Color(1, 1, 1, 0.75)
+offset_left = 420.0
+offset_top = 72.0
+offset_right = 1264.0
+offset_bottom = 92.0
+theme_override_colors/font_color = Color(1, 1, 1, 0.55)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
-theme_override_constants/outline_size = 2
-theme_override_font_sizes/font_size = 12
-text = "Art: Kenney CC0  |  BGM: Louswan/OpenGameArt CC0  |  SFX: procedural + OpenGameArt"
+theme_override_constants/outline_size = 1
+theme_override_font_sizes/font_size = 11
+text = "Art: Kenney CC0  |  BGM: Louswan/OpenGameArt CC0"
+horizontal_alignment = 2

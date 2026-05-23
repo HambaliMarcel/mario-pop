@@ -14,11 +14,12 @@ const GROUND_TILE_ROWS := 2
 const GROUND_BOTTOM_Y := GROUND_TOP_Y + TILE_SIZE * GROUND_TILE_ROWS
 const LEVEL_WIDTH := 3840
 
+## Fixed vertical framing: ground sits in the lower third (Mario-style).
+const CAMERA_ANCHOR_Y := GROUND_TOP_Y - int(HEIGHT * 0.42)
+const CAMERA_BOTTOM_PAD := 24.0
+
 const FLOOR_Y := GROUND_TOP_Y
 const PIT_DEATH_Y := GROUND_BOTTOM_Y + 160
-const CAMERA_BOTTOM_PAD := 12.0
-const CAMERA_ANCHOR_Y := GROUND_BOTTOM_Y - HEIGHT * 0.5 + CAMERA_BOTTOM_PAD
-
 const BEE_FEET_Y := 12.0
 const COIN_FLOAT_Y := 56.0
 const PLAYER_SPRITE_SCALE := ART_SCALE

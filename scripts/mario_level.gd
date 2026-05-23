@@ -10,11 +10,14 @@ extends Node2D
 
 var _score_label: Label = null
 var _checkpoint_label: Label = null
+var _power_label: Label = null
 
 
 func _ready() -> void:
 	_ensure_score_label()
 	_ensure_checkpoint_label()
+	_ensure_power_label()
+	_configure_background()
 	LevelBuilder.build(_level_root, _goal)
 	if _player.has_method("set_level_limit"):
 		_player.set_level_limit(LevelBuilder.LEVEL_WIDTH)
@@ -23,11 +26,57 @@ func _ready() -> void:
 	GameManager.hp_changed.connect(_on_hp_changed)
 	GameManager.time_changed.connect(_on_time_changed)
 	GameManager.score_changed.connect(_on_score_changed)
+	GameManager.star_power_changed.connect(_on_star_power_changed)
 	GameManager.game_won.connect(_on_game_won)
 	GameManager.game_lost.connect(_on_game_lost)
 	_on_hp_changed(GameManager.hp, GameManager.MAX_HP)
 	_on_time_changed(int(GameManager.time_left))
 	_on_score_changed(GameManager.score, GameManager.coins)
+	_on_star_power_changed(GameManager.is_star_power_active(), GameManager.star_power_left)
+
+
+func _ensure_power_label() -> void:
+	var hud := get_node_or_null("HUD")
+	if hud == null:
+		return
+	_power_label = hud.get_node_or_null("PowerLabel") as Label
+	if _power_label != null:
+		return
+	_power_label = Label.new()
+	_power_label.name = "PowerLabel"
+	_power_label.text = ""
+	_power_label.position = Vector2(16.0, 72.0)
+	_power_label.add_theme_color_override("font_color", Color(1.0, 0.85, 0.35))
+	_power_label.add_theme_font_size_override("font_size", 18)
+	hud.add_child(_power_label)
+
+
+func _on_star_power_changed(active: bool, seconds_left: float) -> void:
+	if _power_label == null:
+		return
+	if not active:
+		_power_label.text = ""
+		return
+	_power_label.text = "STAR POWER: %.1fs" % seconds_left
+
+
+func _configure_background() -> void:
+	var sky := get_node_or_null("SkyFill") as ColorRect
+	if sky:
+		sky.size = Vector2(ViewConfig.LEVEL_WIDTH, ViewConfig.GROUND_TOP_Y)
+		sky.color = Color(0.529, 0.808, 0.922, 1.0)
+
+	var parallax := get_node_or_null("ParallaxBackground")
+	if parallax == null:
+		return
+	for layer_name in ["FarLayer", "MidLayer"]:
+		var layer := parallax.get_node_or_null(layer_name) as ParallaxLayer
+		if layer == null:
+			continue
+		layer.motion_mirroring = Vector2(ViewConfig.LEVEL_WIDTH, 0.0)
+		for child in layer.get_children():
+			if child is Sprite2D:
+				child.position.y = -24.0 if layer_name == "FarLayer" else 320.0
 
 
 func _ensure_score_label() -> void:
