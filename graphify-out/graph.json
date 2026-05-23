@@ -468,7 +468,7 @@
       "source_file": "tools/mcp-enhance-laminer.mjs",
       "source_location": "L1",
       "id": "tools_mcp_enhance_laminer_mjs",
-      "community": 3,
+      "community": 1,
       "norm_label": "mcp-enhance-laminer.mjs"
     },
     {
@@ -477,7 +477,7 @@
       "source_file": "tools/mcp-enhance-mario-pop.mjs",
       "source_location": "L1",
       "id": "tools_mcp_enhance_mario_pop_mjs",
-      "community": 3,
+      "community": 1,
       "norm_label": "mcp-enhance-mario-pop.mjs"
     },
     {
@@ -486,7 +486,7 @@
       "source_file": "tools/mcp-enhance-mario-pop.mjs",
       "source_location": "L11",
       "id": "tools_mcp_enhance_mario_pop_projectroot",
-      "community": 3,
+      "community": 1,
       "norm_label": "projectroot"
     },
     {
@@ -495,7 +495,7 @@
       "source_file": "tools/mcp-enhance-mario-pop.mjs",
       "source_location": "L14",
       "id": "tools_mcp_enhance_mario_pop_env",
-      "community": 3,
+      "community": 1,
       "norm_label": "env"
     },
     {
@@ -504,7 +504,7 @@
       "source_file": "tools/mcp-enhance-mario-pop.mjs",
       "source_location": "L24",
       "id": "tools_mcp_enhance_mario_pop_unwrap",
-      "community": 3,
+      "community": 1,
       "norm_label": "unwrap()"
     },
     {
@@ -513,7 +513,7 @@
       "source_file": "tools/mcp-enhance-mario-pop.mjs",
       "source_location": "L29",
       "id": "tools_mcp_enhance_mario_pop_call",
-      "community": 3,
+      "community": 1,
       "norm_label": "call()"
     },
     {
@@ -522,7 +522,7 @@
       "source_file": "tools/mcp-enhance-mario-pop.mjs",
       "source_location": "L36",
       "id": "tools_mcp_enhance_mario_pop_readtext",
-      "community": 3,
+      "community": 1,
       "norm_label": "readtext()"
     },
     {
@@ -531,7 +531,7 @@
       "source_file": "tools/mcp-enhance-mario-pop.mjs",
       "source_location": "L40",
       "id": "tools_mcp_enhance_mario_pop_writecoinsfx",
-      "community": 3,
+      "community": 1,
       "norm_label": "writecoinsfx()"
     },
     {
@@ -540,7 +540,7 @@
       "source_file": "tools/mcp-enhance-mario-pop.mjs",
       "source_location": "L128",
       "id": "tools_mcp_enhance_mario_pop_main",
-      "community": 3,
+      "community": 1,
       "norm_label": "main()"
     },
     {
@@ -661,6 +661,114 @@
       "norm_label": "mariopopasset()"
     },
     {
+      "label": "AGENTS.md",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L1",
+      "id": "agents_md",
+      "community": 18,
+      "norm_label": "agents.md"
+    },
+    {
+      "label": "GitNexus \u2014 Code Intelligence",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L2",
+      "id": "mario_pop_agents_gitnexus_code_intelligence",
+      "community": 18,
+      "norm_label": "gitnexus \u2014 code intelligence"
+    },
+    {
+      "label": "Always Do",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L8",
+      "id": "mario_pop_agents_always_do",
+      "community": 18,
+      "norm_label": "always do"
+    },
+    {
+      "label": "Never Do",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L16",
+      "id": "mario_pop_agents_never_do",
+      "community": 18,
+      "norm_label": "never do"
+    },
+    {
+      "label": "Resources",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L23",
+      "id": "mario_pop_agents_resources",
+      "community": 18,
+      "norm_label": "resources"
+    },
+    {
+      "label": "CLI",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L32",
+      "id": "mario_pop_agents_cli",
+      "community": 18,
+      "norm_label": "cli"
+    },
+    {
+      "label": "CLAUDE.md",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L1",
+      "id": "claude_md",
+      "community": 19,
+      "norm_label": "claude.md"
+    },
+    {
+      "label": "GitNexus \u2014 Code Intelligence",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L2",
+      "id": "mario_pop_claude_gitnexus_code_intelligence",
+      "community": 19,
+      "norm_label": "gitnexus \u2014 code intelligence"
+    },
+    {
+      "label": "Always Do",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L8",
+      "id": "mario_pop_claude_always_do",
+      "community": 19,
+      "norm_label": "always do"
+    },
+    {
+      "label": "Never Do",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L16",
+      "id": "mario_pop_claude_never_do",
+      "community": 19,
+      "norm_label": "never do"
+    },
+    {
+      "label": "Resources",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L23",
+      "id": "mario_pop_claude_resources",
+      "community": 19,
+      "norm_label": "resources"
+    },
+    {
+      "label": "CLI",
+      "file_type": "document",
+      "source_file": "CLAUDE.md",
+      "source_location": "L32",
+      "id": "mario_pop_claude_cli",
+      "community": 19,
+      "norm_label": "cli"
+    },
+    {
       "label": "README.md",
       "file_type": "document",
       "source_file": "README.md",
@@ -758,6 +866,762 @@
       "id": "mario_pop_readme_license",
       "community": 2,
       "norm_label": "license"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L1",
+      "id": "claude_skills_gitnexus_gitnexus_cli_skill_md",
+      "community": 13,
+      "norm_label": "skill.md"
+    },
+    {
+      "label": "GitNexus CLI Commands",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L6",
+      "id": "gitnexus_cli_skill_gitnexus_cli_commands",
+      "community": 13,
+      "norm_label": "gitnexus cli commands"
+    },
+    {
+      "label": "Commands",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L10",
+      "id": "gitnexus_cli_skill_commands",
+      "community": 13,
+      "norm_label": "commands"
+    },
+    {
+      "label": "analyze \u2014 Build or refresh the index",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L12",
+      "id": "gitnexus_cli_skill_analyze_build_or_refresh_the_index",
+      "community": 13,
+      "norm_label": "analyze \u2014 build or refresh the index"
+    },
+    {
+      "label": "code:bash (npx gitnexus analyze)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L14",
+      "id": "gitnexus_cli_skill_codeblock_1",
+      "community": 13,
+      "norm_label": "code:bash (npx gitnexus analyze)"
+    },
+    {
+      "label": "status \u2014 Check index freshness",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L28",
+      "id": "gitnexus_cli_skill_status_check_index_freshness",
+      "community": 13,
+      "norm_label": "status \u2014 check index freshness"
+    },
+    {
+      "label": "code:bash (npx gitnexus status)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L30",
+      "id": "gitnexus_cli_skill_codeblock_2",
+      "community": 13,
+      "norm_label": "code:bash (npx gitnexus status)"
+    },
+    {
+      "label": "clean \u2014 Delete the index",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L36",
+      "id": "gitnexus_cli_skill_clean_delete_the_index",
+      "community": 13,
+      "norm_label": "clean \u2014 delete the index"
+    },
+    {
+      "label": "code:bash (npx gitnexus clean)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L38",
+      "id": "gitnexus_cli_skill_codeblock_3",
+      "community": 13,
+      "norm_label": "code:bash (npx gitnexus clean)"
+    },
+    {
+      "label": "wiki \u2014 Generate documentation from the graph",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L49",
+      "id": "gitnexus_cli_skill_wiki_generate_documentation_from_the_graph",
+      "community": 13,
+      "norm_label": "wiki \u2014 generate documentation from the graph"
+    },
+    {
+      "label": "code:bash (npx gitnexus wiki)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L51",
+      "id": "gitnexus_cli_skill_codeblock_4",
+      "community": 13,
+      "norm_label": "code:bash (npx gitnexus wiki)"
+    },
+    {
+      "label": "list \u2014 Show all indexed repos",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L66",
+      "id": "gitnexus_cli_skill_list_show_all_indexed_repos",
+      "community": 13,
+      "norm_label": "list \u2014 show all indexed repos"
+    },
+    {
+      "label": "code:bash (npx gitnexus list)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L68",
+      "id": "gitnexus_cli_skill_codeblock_5",
+      "community": 13,
+      "norm_label": "code:bash (npx gitnexus list)"
+    },
+    {
+      "label": "After Indexing",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L74",
+      "id": "gitnexus_cli_skill_after_indexing",
+      "community": 13,
+      "norm_label": "after indexing"
+    },
+    {
+      "label": "Troubleshooting",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L79",
+      "id": "gitnexus_cli_skill_troubleshooting",
+      "community": 13,
+      "norm_label": "troubleshooting"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L1",
+      "id": "claude_skills_gitnexus_gitnexus_debugging_skill_md",
+      "community": 14,
+      "norm_label": "skill.md"
+    },
+    {
+      "label": "Debugging with GitNexus",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L6",
+      "id": "gitnexus_debugging_skill_debugging_with_gitnexus",
+      "community": 14,
+      "norm_label": "debugging with gitnexus"
+    },
+    {
+      "label": "When to Use",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L8",
+      "id": "gitnexus_debugging_skill_when_to_use",
+      "community": 14,
+      "norm_label": "when to use"
+    },
+    {
+      "label": "Workflow",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L16",
+      "id": "gitnexus_debugging_skill_workflow",
+      "community": 14,
+      "norm_label": "workflow"
+    },
+    {
+      "label": "code:block1 (1. gitnexus_query({query: \"<error or symptom>\"})            )",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L18",
+      "id": "gitnexus_debugging_skill_codeblock_1",
+      "community": 14,
+      "norm_label": "code:block1 (1. gitnexus_query({query: \"<error or symptom>\"})            )"
+    },
+    {
+      "label": "Checklist",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L27",
+      "id": "gitnexus_debugging_skill_checklist",
+      "community": 14,
+      "norm_label": "checklist"
+    },
+    {
+      "label": "code:block2 (- [ ] Understand the symptom (error message, unexpected beha)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L29",
+      "id": "gitnexus_debugging_skill_codeblock_2",
+      "community": 14,
+      "norm_label": "code:block2 (- [ ] understand the symptom (error message, unexpected beha)"
+    },
+    {
+      "label": "Debugging Patterns",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L39",
+      "id": "gitnexus_debugging_skill_debugging_patterns",
+      "community": 14,
+      "norm_label": "debugging patterns"
+    },
+    {
+      "label": "Tools",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L49",
+      "id": "gitnexus_debugging_skill_tools",
+      "community": 14,
+      "norm_label": "tools"
+    },
+    {
+      "label": "code:block3 (gitnexus_query({query: \"payment validation error\"}))",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L53",
+      "id": "gitnexus_debugging_skill_codeblock_3",
+      "community": 14,
+      "norm_label": "code:block3 (gitnexus_query({query: \"payment validation error\"}))"
+    },
+    {
+      "label": "code:block4 (gitnexus_context({name: \"validatePayment\"}))",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L61",
+      "id": "gitnexus_debugging_skill_codeblock_4",
+      "community": 14,
+      "norm_label": "code:block4 (gitnexus_context({name: \"validatepayment\"}))"
+    },
+    {
+      "label": "code:cypher (MATCH path = (a)-[:CodeRelation {type: 'CALLS'}*1..2]->(b:Fu)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L70",
+      "id": "gitnexus_debugging_skill_codeblock_5",
+      "community": 14,
+      "norm_label": "code:cypher (match path = (a)-[:coderelation {type: 'calls'}*1..2]->(b:fu)"
+    },
+    {
+      "label": "Example: \"Payment endpoint returns 500 intermittently\"",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L75",
+      "id": "gitnexus_debugging_skill_example_payment_endpoint_returns_500_intermittently",
+      "community": 14,
+      "norm_label": "example: \"payment endpoint returns 500 intermittently\""
+    },
+    {
+      "label": "code:block6 (1. gitnexus_query({query: \"payment error handling\"}))",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L77",
+      "id": "gitnexus_debugging_skill_codeblock_6",
+      "community": 14,
+      "norm_label": "code:block6 (1. gitnexus_query({query: \"payment error handling\"}))"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L1",
+      "id": "claude_skills_gitnexus_gitnexus_exploring_skill_md",
+      "community": 16,
+      "norm_label": "skill.md"
+    },
+    {
+      "label": "Exploring Codebases with GitNexus",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L6",
+      "id": "gitnexus_exploring_skill_exploring_codebases_with_gitnexus",
+      "community": 16,
+      "norm_label": "exploring codebases with gitnexus"
+    },
+    {
+      "label": "When to Use",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L8",
+      "id": "gitnexus_exploring_skill_when_to_use",
+      "community": 16,
+      "norm_label": "when to use"
+    },
+    {
+      "label": "Workflow",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L16",
+      "id": "gitnexus_exploring_skill_workflow",
+      "community": 16,
+      "norm_label": "workflow"
+    },
+    {
+      "label": "code:block1 (1. READ gitnexus://repos                          \u2192 Discover)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L18",
+      "id": "gitnexus_exploring_skill_codeblock_1",
+      "community": 16,
+      "norm_label": "code:block1 (1. read gitnexus://repos                          \u2192 discover)"
+    },
+    {
+      "label": "Checklist",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L28",
+      "id": "gitnexus_exploring_skill_checklist",
+      "community": 16,
+      "norm_label": "checklist"
+    },
+    {
+      "label": "code:block2 (- [ ] READ gitnexus://repo/{name}/context)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L30",
+      "id": "gitnexus_exploring_skill_codeblock_2",
+      "community": 16,
+      "norm_label": "code:block2 (- [ ] read gitnexus://repo/{name}/context)"
+    },
+    {
+      "label": "Resources",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L39",
+      "id": "gitnexus_exploring_skill_resources",
+      "community": 16,
+      "norm_label": "resources"
+    },
+    {
+      "label": "Tools",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L48",
+      "id": "gitnexus_exploring_skill_tools",
+      "community": 16,
+      "norm_label": "tools"
+    },
+    {
+      "label": "code:block3 (gitnexus_query({query: \"payment processing\"}))",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L52",
+      "id": "gitnexus_exploring_skill_codeblock_3",
+      "community": 16,
+      "norm_label": "code:block3 (gitnexus_query({query: \"payment processing\"}))"
+    },
+    {
+      "label": "code:block4 (gitnexus_context({name: \"validateUser\"}))",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L60",
+      "id": "gitnexus_exploring_skill_codeblock_4",
+      "community": 16,
+      "norm_label": "code:block4 (gitnexus_context({name: \"validateuser\"}))"
+    },
+    {
+      "label": "Example: \"How does payment processing work?\"",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L67",
+      "id": "gitnexus_exploring_skill_example_how_does_payment_processing_work",
+      "community": 16,
+      "norm_label": "example: \"how does payment processing work?\""
+    },
+    {
+      "label": "code:block5 (1. READ gitnexus://repo/my-app/context       \u2192 918 symbols, )",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L69",
+      "id": "gitnexus_exploring_skill_codeblock_5",
+      "community": 16,
+      "norm_label": "code:block5 (1. read gitnexus://repo/my-app/context       \u2192 918 symbols, )"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L1",
+      "id": "claude_skills_gitnexus_gitnexus_guide_skill_md",
+      "community": 17,
+      "norm_label": "skill.md"
+    },
+    {
+      "label": "GitNexus Guide",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L6",
+      "id": "gitnexus_guide_skill_gitnexus_guide",
+      "community": 17,
+      "norm_label": "gitnexus guide"
+    },
+    {
+      "label": "Always Start Here",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L10",
+      "id": "gitnexus_guide_skill_always_start_here",
+      "community": 17,
+      "norm_label": "always start here"
+    },
+    {
+      "label": "Skills",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L20",
+      "id": "gitnexus_guide_skill_skills",
+      "community": 17,
+      "norm_label": "skills"
+    },
+    {
+      "label": "Tools Reference",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L31",
+      "id": "gitnexus_guide_skill_tools_reference",
+      "community": 17,
+      "norm_label": "tools reference"
+    },
+    {
+      "label": "Resources Reference",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L43",
+      "id": "gitnexus_guide_skill_resources_reference",
+      "community": 17,
+      "norm_label": "resources reference"
+    },
+    {
+      "label": "Graph Schema",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L56",
+      "id": "gitnexus_guide_skill_graph_schema",
+      "community": 17,
+      "norm_label": "graph schema"
+    },
+    {
+      "label": "code:cypher (MATCH (caller)-[:CodeRelation {type: 'CALLS'}]->(f:Function )",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L61",
+      "id": "gitnexus_guide_skill_codeblock_1",
+      "community": 17,
+      "norm_label": "code:cypher (match (caller)-[:coderelation {type: 'calls'}]->(f:function )"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L1",
+      "id": "claude_skills_gitnexus_gitnexus_impact_analysis_skill_md",
+      "community": 15,
+      "norm_label": "skill.md"
+    },
+    {
+      "label": "Impact Analysis with GitNexus",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L6",
+      "id": "gitnexus_impact_analysis_skill_impact_analysis_with_gitnexus",
+      "community": 15,
+      "norm_label": "impact analysis with gitnexus"
+    },
+    {
+      "label": "When to Use",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L8",
+      "id": "gitnexus_impact_analysis_skill_when_to_use",
+      "community": 15,
+      "norm_label": "when to use"
+    },
+    {
+      "label": "Workflow",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L17",
+      "id": "gitnexus_impact_analysis_skill_workflow",
+      "community": 15,
+      "norm_label": "workflow"
+    },
+    {
+      "label": "code:block1 (1. gitnexus_impact({target: \"X\", direction: \"upstream\"})  \u2192 )",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L19",
+      "id": "gitnexus_impact_analysis_skill_codeblock_1",
+      "community": 15,
+      "norm_label": "code:block1 (1. gitnexus_impact({target: \"x\", direction: \"upstream\"})  \u2192 )"
+    },
+    {
+      "label": "Checklist",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L28",
+      "id": "gitnexus_impact_analysis_skill_checklist",
+      "community": 15,
+      "norm_label": "checklist"
+    },
+    {
+      "label": "code:block2 (- [ ] gitnexus_impact({target, direction: \"upstream\"}) to fi)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L30",
+      "id": "gitnexus_impact_analysis_skill_codeblock_2",
+      "community": 15,
+      "norm_label": "code:block2 (- [ ] gitnexus_impact({target, direction: \"upstream\"}) to fi)"
+    },
+    {
+      "label": "Understanding Output",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L39",
+      "id": "gitnexus_impact_analysis_skill_understanding_output",
+      "community": 15,
+      "norm_label": "understanding output"
+    },
+    {
+      "label": "Risk Assessment",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L47",
+      "id": "gitnexus_impact_analysis_skill_risk_assessment",
+      "community": 15,
+      "norm_label": "risk assessment"
+    },
+    {
+      "label": "Tools",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L56",
+      "id": "gitnexus_impact_analysis_skill_tools",
+      "community": 15,
+      "norm_label": "tools"
+    },
+    {
+      "label": "code:block3 (gitnexus_impact({)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L60",
+      "id": "gitnexus_impact_analysis_skill_codeblock_3",
+      "community": 15,
+      "norm_label": "code:block3 (gitnexus_impact({)"
+    },
+    {
+      "label": "code:block4 (gitnexus_detect_changes({scope: \"staged\"}))",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L78",
+      "id": "gitnexus_impact_analysis_skill_codeblock_4",
+      "community": 15,
+      "norm_label": "code:block4 (gitnexus_detect_changes({scope: \"staged\"}))"
+    },
+    {
+      "label": "Example: \"What breaks if I change validateUser?\"",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L86",
+      "id": "gitnexus_impact_analysis_skill_example_what_breaks_if_i_change_validateuser",
+      "community": 15,
+      "norm_label": "example: \"what breaks if i change validateuser?\""
+    },
+    {
+      "label": "code:block5 (1. gitnexus_impact({target: \"validateUser\", direction: \"upst)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L88",
+      "id": "gitnexus_impact_analysis_skill_codeblock_5",
+      "community": 15,
+      "norm_label": "code:block5 (1. gitnexus_impact({target: \"validateuser\", direction: \"upst)"
+    },
+    {
+      "label": "SKILL.md",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L1",
+      "id": "claude_skills_gitnexus_gitnexus_refactoring_skill_md",
+      "community": 3,
+      "norm_label": "skill.md"
+    },
+    {
+      "label": "Refactoring with GitNexus",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L6",
+      "id": "gitnexus_refactoring_skill_refactoring_with_gitnexus",
+      "community": 3,
+      "norm_label": "refactoring with gitnexus"
+    },
+    {
+      "label": "When to Use",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L8",
+      "id": "gitnexus_refactoring_skill_when_to_use",
+      "community": 3,
+      "norm_label": "when to use"
+    },
+    {
+      "label": "Workflow",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L16",
+      "id": "gitnexus_refactoring_skill_workflow",
+      "community": 3,
+      "norm_label": "workflow"
+    },
+    {
+      "label": "code:block1 (1. gitnexus_impact({target: \"X\", direction: \"upstream\"})  \u2192 )",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L18",
+      "id": "gitnexus_refactoring_skill_codeblock_1",
+      "community": 3,
+      "norm_label": "code:block1 (1. gitnexus_impact({target: \"x\", direction: \"upstream\"})  \u2192 )"
+    },
+    {
+      "label": "Checklists",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L27",
+      "id": "gitnexus_refactoring_skill_checklists",
+      "community": 3,
+      "norm_label": "checklists"
+    },
+    {
+      "label": "Rename Symbol",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L29",
+      "id": "gitnexus_refactoring_skill_rename_symbol",
+      "community": 3,
+      "norm_label": "rename symbol"
+    },
+    {
+      "label": "code:block2 (- [ ] gitnexus_rename({symbol_name: \"oldName\", new_name: \"ne)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L31",
+      "id": "gitnexus_refactoring_skill_codeblock_2",
+      "community": 3,
+      "norm_label": "code:block2 (- [ ] gitnexus_rename({symbol_name: \"oldname\", new_name: \"ne)"
+    },
+    {
+      "label": "Extract Module",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L39",
+      "id": "gitnexus_refactoring_skill_extract_module",
+      "community": 3,
+      "norm_label": "extract module"
+    },
+    {
+      "label": "code:block3 (- [ ] gitnexus_context({name: target}) \u2014 see all incoming/ou)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L41",
+      "id": "gitnexus_refactoring_skill_codeblock_3",
+      "community": 3,
+      "norm_label": "code:block3 (- [ ] gitnexus_context({name: target}) \u2014 see all incoming/ou)"
+    },
+    {
+      "label": "Split Function/Service",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L50",
+      "id": "gitnexus_refactoring_skill_split_function_service",
+      "community": 3,
+      "norm_label": "split function/service"
+    },
+    {
+      "label": "code:block4 (- [ ] gitnexus_context({name: target}) \u2014 understand all call)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L52",
+      "id": "gitnexus_refactoring_skill_codeblock_4",
+      "community": 3,
+      "norm_label": "code:block4 (- [ ] gitnexus_context({name: target}) \u2014 understand all call)"
+    },
+    {
+      "label": "Tools",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L62",
+      "id": "gitnexus_refactoring_skill_tools",
+      "community": 3,
+      "norm_label": "tools"
+    },
+    {
+      "label": "code:block5 (gitnexus_rename({symbol_name: \"validateUser\", new_name: \"aut)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L66",
+      "id": "gitnexus_refactoring_skill_codeblock_5",
+      "community": 3,
+      "norm_label": "code:block5 (gitnexus_rename({symbol_name: \"validateuser\", new_name: \"aut)"
+    },
+    {
+      "label": "code:block6 (gitnexus_impact({target: \"validateUser\", direction: \"upstrea)",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L75",
+      "id": "gitnexus_refactoring_skill_codeblock_6",
+      "community": 3,
+      "norm_label": "code:block6 (gitnexus_impact({target: \"validateuser\", direction: \"upstrea)"
+    },
+    {
+      "label": "code:block7 (gitnexus_detect_changes({scope: \"all\"}))",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L83",
+      "id": "gitnexus_refactoring_skill_codeblock_7",
+      "community": 3,
+      "norm_label": "code:block7 (gitnexus_detect_changes({scope: \"all\"}))"
+    },
+    {
+      "label": "code:cypher (MATCH (caller)-[:CodeRelation {type: 'CALLS'}]->(f:Function )",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L92",
+      "id": "gitnexus_refactoring_skill_codeblock_8",
+      "community": 3,
+      "norm_label": "code:cypher (match (caller)-[:coderelation {type: 'calls'}]->(f:function )"
+    },
+    {
+      "label": "Risk Rules",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L97",
+      "id": "gitnexus_refactoring_skill_risk_rules",
+      "community": 3,
+      "norm_label": "risk rules"
+    },
+    {
+      "label": "Example: Rename `validateUser` to `authenticateUser`",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L106",
+      "id": "gitnexus_refactoring_skill_example_rename_validateuser_to_authenticateuser",
+      "community": 3,
+      "norm_label": "example: rename `validateuser` to `authenticateuser`"
+    },
+    {
+      "label": "code:block9 (1. gitnexus_rename({symbol_name: \"validateUser\", new_name: \")",
+      "file_type": "document",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L108",
+      "id": "gitnexus_refactoring_skill_codeblock_9",
+      "community": 3,
+      "norm_label": "code:block9 (1. gitnexus_rename({symbol_name: \"validateuser\", new_name: \")"
     },
     {
       "label": "README.md",
@@ -884,9 +1748,9 @@
       "source_file": "addons/terravolt_mcp/macros/dialog_system/dialog_ui.json",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_macros_dialog_system_dialog_ui_json",
-      "target": "dialog_system_dialog_ui_root_type",
-      "confidence_score": 1.0
+      "target": "dialog_system_dialog_ui_root_type"
     },
     {
       "relation": "contains",
@@ -894,9 +1758,9 @@
       "source_file": "addons/terravolt_mcp/macros/dialog_system/dialog_ui.json",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_macros_dialog_system_dialog_ui_json",
-      "target": "dialog_system_dialog_ui_layer",
-      "confidence_score": 1.0
+      "target": "dialog_system_dialog_ui_layer"
     },
     {
       "relation": "contains",
@@ -904,9 +1768,9 @@
       "source_file": "addons/terravolt_mcp/macros/dialog_system/dialog_ui.json",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_macros_dialog_system_dialog_ui_json",
-      "target": "dialog_system_dialog_ui_children",
-      "confidence_score": 1.0
+      "target": "dialog_system_dialog_ui_children"
     },
     {
       "relation": "contains",
@@ -914,9 +1778,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/dialog.json",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_dialog_json",
-      "target": "ui_dialog_root_type",
-      "confidence_score": 1.0
+      "target": "ui_dialog_root_type"
     },
     {
       "relation": "contains",
@@ -924,9 +1788,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/dialog.json",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_dialog_json",
-      "target": "ui_dialog_type",
-      "confidence_score": 1.0
+      "target": "ui_dialog_type"
     },
     {
       "relation": "contains",
@@ -934,9 +1798,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/dialog.json",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_dialog_json",
-      "target": "ui_dialog_name",
-      "confidence_score": 1.0
+      "target": "ui_dialog_name"
     },
     {
       "relation": "contains",
@@ -944,9 +1808,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/dialog.json",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_dialog_json",
-      "target": "ui_dialog_anchors",
-      "confidence_score": 1.0
+      "target": "ui_dialog_anchors"
     },
     {
       "relation": "contains",
@@ -954,9 +1818,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/dialog.json",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_dialog_json",
-      "target": "ui_dialog_children",
-      "confidence_score": 1.0
+      "target": "ui_dialog_children"
     },
     {
       "relation": "contains",
@@ -964,9 +1828,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/hud.json",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_hud_json",
-      "target": "ui_hud_root_type",
-      "confidence_score": 1.0
+      "target": "ui_hud_root_type"
     },
     {
       "relation": "contains",
@@ -974,9 +1838,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/hud.json",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_hud_json",
-      "target": "ui_hud_type",
-      "confidence_score": 1.0
+      "target": "ui_hud_type"
     },
     {
       "relation": "contains",
@@ -984,9 +1848,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/hud.json",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_hud_json",
-      "target": "ui_hud_name",
-      "confidence_score": 1.0
+      "target": "ui_hud_name"
     },
     {
       "relation": "contains",
@@ -994,9 +1858,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/hud.json",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_hud_json",
-      "target": "ui_hud_anchors",
-      "confidence_score": 1.0
+      "target": "ui_hud_anchors"
     },
     {
       "relation": "contains",
@@ -1004,9 +1868,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/hud.json",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_hud_json",
-      "target": "ui_hud_children",
-      "confidence_score": 1.0
+      "target": "ui_hud_children"
     },
     {
       "relation": "contains",
@@ -1014,9 +1878,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/inventory.json",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_inventory_json",
-      "target": "ui_inventory_root_type",
-      "confidence_score": 1.0
+      "target": "ui_inventory_root_type"
     },
     {
       "relation": "contains",
@@ -1024,9 +1888,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/inventory.json",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_inventory_json",
-      "target": "ui_inventory_type",
-      "confidence_score": 1.0
+      "target": "ui_inventory_type"
     },
     {
       "relation": "contains",
@@ -1034,9 +1898,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/inventory.json",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_inventory_json",
-      "target": "ui_inventory_name",
-      "confidence_score": 1.0
+      "target": "ui_inventory_name"
     },
     {
       "relation": "contains",
@@ -1044,9 +1908,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/inventory.json",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_inventory_json",
-      "target": "ui_inventory_anchors",
-      "confidence_score": 1.0
+      "target": "ui_inventory_anchors"
     },
     {
       "relation": "contains",
@@ -1054,9 +1918,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/inventory.json",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_inventory_json",
-      "target": "ui_inventory_children",
-      "confidence_score": 1.0
+      "target": "ui_inventory_children"
     },
     {
       "relation": "contains",
@@ -1064,9 +1928,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/loading.json",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_loading_json",
-      "target": "ui_loading_root_type",
-      "confidence_score": 1.0
+      "target": "ui_loading_root_type"
     },
     {
       "relation": "contains",
@@ -1074,9 +1938,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/loading.json",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_loading_json",
-      "target": "ui_loading_type",
-      "confidence_score": 1.0
+      "target": "ui_loading_type"
     },
     {
       "relation": "contains",
@@ -1084,9 +1948,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/loading.json",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_loading_json",
-      "target": "ui_loading_name",
-      "confidence_score": 1.0
+      "target": "ui_loading_name"
     },
     {
       "relation": "contains",
@@ -1094,9 +1958,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/loading.json",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_loading_json",
-      "target": "ui_loading_anchors",
-      "confidence_score": 1.0
+      "target": "ui_loading_anchors"
     },
     {
       "relation": "contains",
@@ -1104,9 +1968,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/loading.json",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_loading_json",
-      "target": "ui_loading_children",
-      "confidence_score": 1.0
+      "target": "ui_loading_children"
     },
     {
       "relation": "contains",
@@ -1114,9 +1978,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/pause.json",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_pause_json",
-      "target": "ui_pause_root_type",
-      "confidence_score": 1.0
+      "target": "ui_pause_root_type"
     },
     {
       "relation": "contains",
@@ -1124,9 +1988,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/pause.json",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_pause_json",
-      "target": "ui_pause_type",
-      "confidence_score": 1.0
+      "target": "ui_pause_type"
     },
     {
       "relation": "contains",
@@ -1134,9 +1998,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/pause.json",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_pause_json",
-      "target": "ui_pause_name",
-      "confidence_score": 1.0
+      "target": "ui_pause_name"
     },
     {
       "relation": "contains",
@@ -1144,9 +2008,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/pause.json",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_pause_json",
-      "target": "ui_pause_anchors",
-      "confidence_score": 1.0
+      "target": "ui_pause_anchors"
     },
     {
       "relation": "contains",
@@ -1154,9 +2018,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/pause.json",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_pause_json",
-      "target": "ui_pause_children",
-      "confidence_score": 1.0
+      "target": "ui_pause_children"
     },
     {
       "relation": "contains",
@@ -1164,9 +2028,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/settings.json",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_settings_json",
-      "target": "ui_settings_root_type",
-      "confidence_score": 1.0
+      "target": "ui_settings_root_type"
     },
     {
       "relation": "contains",
@@ -1174,9 +2038,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/settings.json",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_settings_json",
-      "target": "ui_settings_type",
-      "confidence_score": 1.0
+      "target": "ui_settings_type"
     },
     {
       "relation": "contains",
@@ -1184,9 +2048,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/settings.json",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_settings_json",
-      "target": "ui_settings_name",
-      "confidence_score": 1.0
+      "target": "ui_settings_name"
     },
     {
       "relation": "contains",
@@ -1194,9 +2058,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/settings.json",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_settings_json",
-      "target": "ui_settings_anchors",
-      "confidence_score": 1.0
+      "target": "ui_settings_anchors"
     },
     {
       "relation": "contains",
@@ -1204,9 +2068,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/settings.json",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_settings_json",
-      "target": "ui_settings_children",
-      "confidence_score": 1.0
+      "target": "ui_settings_children"
     },
     {
       "relation": "contains",
@@ -1214,9 +2078,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/title.json",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_title_json",
-      "target": "ui_title_root_type",
-      "confidence_score": 1.0
+      "target": "ui_title_root_type"
     },
     {
       "relation": "contains",
@@ -1224,9 +2088,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/title.json",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_title_json",
-      "target": "ui_title_type",
-      "confidence_score": 1.0
+      "target": "ui_title_type"
     },
     {
       "relation": "contains",
@@ -1234,9 +2098,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/title.json",
       "source_location": "L4",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_title_json",
-      "target": "ui_title_name",
-      "confidence_score": 1.0
+      "target": "ui_title_name"
     },
     {
       "relation": "contains",
@@ -1244,9 +2108,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/title.json",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_title_json",
-      "target": "ui_title_anchors",
-      "confidence_score": 1.0
+      "target": "ui_title_anchors"
     },
     {
       "relation": "contains",
@@ -1254,9 +2118,9 @@
       "source_file": "addons/terravolt_mcp/presets/ui/title.json",
       "source_location": "L6",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_presets_ui_title_json",
-      "target": "ui_title_children",
-      "confidence_score": 1.0
+      "target": "ui_title_children"
     },
     {
       "relation": "contains",
@@ -1264,9 +2128,9 @@
       "source_file": "tools/generate-sfx.mjs",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_generate_sfx_mjs",
-      "target": "tools_generate_sfx_outdir",
-      "confidence_score": 1.0
+      "target": "tools_generate_sfx_outdir"
     },
     {
       "relation": "contains",
@@ -1274,9 +2138,9 @@
       "source_file": "tools/generate-sfx.mjs",
       "source_location": "L7",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_generate_sfx_mjs",
-      "target": "tools_generate_sfx_writewav",
-      "confidence_score": 1.0
+      "target": "tools_generate_sfx_writewav"
     },
     {
       "relation": "contains",
@@ -1284,9 +2148,9 @@
       "source_file": "tools/generate-sfx.mjs",
       "source_location": "L34",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_generate_sfx_mjs",
-      "target": "tools_generate_sfx_writefallwav",
-      "confidence_score": 1.0
+      "target": "tools_generate_sfx_writefallwav"
     },
     {
       "relation": "contains",
@@ -1294,9 +2158,9 @@
       "source_file": "tools/generate-sfx.mjs",
       "source_location": "L63",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_generate_sfx_mjs",
-      "target": "tools_generate_sfx_writewalkwav",
-      "confidence_score": 1.0
+      "target": "tools_generate_sfx_writewalkwav"
     },
     {
       "relation": "imports_from",
@@ -1305,9 +2169,9 @@
       "source_file": "tools/mcp-enhance-laminer.mjs",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_enhance_laminer_mjs",
-      "target": "tools_mcp_enhance_mario_pop_mjs",
-      "confidence_score": 1.0
+      "target": "tools_mcp_enhance_mario_pop_mjs"
     },
     {
       "relation": "imports_from",
@@ -1316,9 +2180,9 @@
       "source_file": "tools/mcp-enhance-mario-pop.mjs",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_enhance_mario_pop_mjs",
-      "target": "tools_project_paths_mjs",
-      "confidence_score": 1.0
+      "target": "tools_project_paths_mjs"
     },
     {
       "relation": "imports",
@@ -1327,9 +2191,9 @@
       "source_file": "tools/mcp-enhance-mario-pop.mjs",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_enhance_mario_pop_mjs",
-      "target": "tools_project_paths_mariopopasset",
-      "confidence_score": 1.0
+      "target": "tools_project_paths_mariopopasset"
     },
     {
       "relation": "imports",
@@ -1338,9 +2202,9 @@
       "source_file": "tools/mcp-enhance-mario-pop.mjs",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_enhance_mario_pop_mjs",
-      "target": "tools_project_paths_resolvemariopopproject",
-      "confidence_score": 1.0
+      "target": "tools_project_paths_resolvemariopopproject"
     },
     {
       "relation": "contains",
@@ -1348,9 +2212,9 @@
       "source_file": "tools/mcp-enhance-mario-pop.mjs",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_enhance_mario_pop_mjs",
-      "target": "tools_mcp_enhance_mario_pop_projectroot",
-      "confidence_score": 1.0
+      "target": "tools_mcp_enhance_mario_pop_projectroot"
     },
     {
       "relation": "contains",
@@ -1358,9 +2222,9 @@
       "source_file": "tools/mcp-enhance-mario-pop.mjs",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_enhance_mario_pop_mjs",
-      "target": "tools_mcp_enhance_mario_pop_env",
-      "confidence_score": 1.0
+      "target": "tools_mcp_enhance_mario_pop_env"
     },
     {
       "relation": "contains",
@@ -1368,9 +2232,9 @@
       "source_file": "tools/mcp-enhance-mario-pop.mjs",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_enhance_mario_pop_mjs",
-      "target": "tools_mcp_enhance_mario_pop_unwrap",
-      "confidence_score": 1.0
+      "target": "tools_mcp_enhance_mario_pop_unwrap"
     },
     {
       "relation": "contains",
@@ -1378,9 +2242,9 @@
       "source_file": "tools/mcp-enhance-mario-pop.mjs",
       "source_location": "L29",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_enhance_mario_pop_mjs",
-      "target": "tools_mcp_enhance_mario_pop_call",
-      "confidence_score": 1.0
+      "target": "tools_mcp_enhance_mario_pop_call"
     },
     {
       "relation": "contains",
@@ -1388,9 +2252,9 @@
       "source_file": "tools/mcp-enhance-mario-pop.mjs",
       "source_location": "L36",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_enhance_mario_pop_mjs",
-      "target": "tools_mcp_enhance_mario_pop_readtext",
-      "confidence_score": 1.0
+      "target": "tools_mcp_enhance_mario_pop_readtext"
     },
     {
       "relation": "contains",
@@ -1398,9 +2262,9 @@
       "source_file": "tools/mcp-enhance-mario-pop.mjs",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_enhance_mario_pop_mjs",
-      "target": "tools_mcp_enhance_mario_pop_writecoinsfx",
-      "confidence_score": 1.0
+      "target": "tools_mcp_enhance_mario_pop_writecoinsfx"
     },
     {
       "relation": "contains",
@@ -1408,9 +2272,9 @@
       "source_file": "tools/mcp-enhance-mario-pop.mjs",
       "source_location": "L128",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_enhance_mario_pop_mjs",
-      "target": "tools_mcp_enhance_mario_pop_main",
-      "confidence_score": 1.0
+      "target": "tools_mcp_enhance_mario_pop_main"
     },
     {
       "relation": "calls",
@@ -1419,9 +2283,9 @@
       "source_file": "tools/mcp-enhance-mario-pop.mjs",
       "source_location": "L31",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_enhance_mario_pop_call",
-      "target": "tools_mcp_enhance_mario_pop_unwrap",
-      "confidence_score": 1.0
+      "target": "tools_mcp_enhance_mario_pop_unwrap"
     },
     {
       "relation": "calls",
@@ -1430,9 +2294,9 @@
       "source_file": "tools/mcp-enhance-mario-pop.mjs",
       "source_location": "L141",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_enhance_mario_pop_main",
-      "target": "tools_mcp_enhance_mario_pop_call",
-      "confidence_score": 1.0
+      "target": "tools_mcp_enhance_mario_pop_call"
     },
     {
       "relation": "calls",
@@ -1441,9 +2305,9 @@
       "source_file": "tools/mcp-enhance-mario-pop.mjs",
       "source_location": "L153",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_enhance_mario_pop_main",
-      "target": "tools_mcp_enhance_mario_pop_readtext",
-      "confidence_score": 1.0
+      "target": "tools_mcp_enhance_mario_pop_readtext"
     },
     {
       "relation": "calls",
@@ -1452,9 +2316,9 @@
       "source_file": "tools/mcp-enhance-mario-pop.mjs",
       "source_location": "L129",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_enhance_mario_pop_main",
-      "target": "tools_mcp_enhance_mario_pop_writecoinsfx",
-      "confidence_score": 1.0
+      "target": "tools_mcp_enhance_mario_pop_writecoinsfx"
     },
     {
       "relation": "calls",
@@ -1474,9 +2338,9 @@
       "source_file": "tools/mcp-improve-game.mjs",
       "source_location": "L3",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_improve_game_mjs",
-      "target": "tools_mcp_improve_mario_pop_mjs",
-      "confidence_score": 1.0
+      "target": "tools_mcp_improve_mario_pop_mjs"
     },
     {
       "relation": "imports_from",
@@ -1485,9 +2349,9 @@
       "source_file": "tools/mcp-improve-mario-pop.mjs",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_improve_mario_pop_mjs",
-      "target": "tools_project_paths_mjs",
-      "confidence_score": 1.0
+      "target": "tools_project_paths_mjs"
     },
     {
       "relation": "imports",
@@ -1496,9 +2360,9 @@
       "source_file": "tools/mcp-improve-mario-pop.mjs",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_improve_mario_pop_mjs",
-      "target": "tools_project_paths_mariopopasset",
-      "confidence_score": 1.0
+      "target": "tools_project_paths_mariopopasset"
     },
     {
       "relation": "imports",
@@ -1507,9 +2371,9 @@
       "source_file": "tools/mcp-improve-mario-pop.mjs",
       "source_location": "L9",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_improve_mario_pop_mjs",
-      "target": "tools_project_paths_resolvemariopopproject",
-      "confidence_score": 1.0
+      "target": "tools_project_paths_resolvemariopopproject"
     },
     {
       "relation": "contains",
@@ -1517,9 +2381,9 @@
       "source_file": "tools/mcp-improve-mario-pop.mjs",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_improve_mario_pop_mjs",
-      "target": "tools_mcp_improve_mario_pop_projectroot",
-      "confidence_score": 1.0
+      "target": "tools_mcp_improve_mario_pop_projectroot"
     },
     {
       "relation": "contains",
@@ -1527,9 +2391,9 @@
       "source_file": "tools/mcp-improve-mario-pop.mjs",
       "source_location": "L14",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_improve_mario_pop_mjs",
-      "target": "tools_mcp_improve_mario_pop_env",
-      "confidence_score": 1.0
+      "target": "tools_mcp_improve_mario_pop_env"
     },
     {
       "relation": "contains",
@@ -1537,9 +2401,9 @@
       "source_file": "tools/mcp-improve-mario-pop.mjs",
       "source_location": "L24",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_improve_mario_pop_mjs",
-      "target": "tools_mcp_improve_mario_pop_unwrap",
-      "confidence_score": 1.0
+      "target": "tools_mcp_improve_mario_pop_unwrap"
     },
     {
       "relation": "contains",
@@ -1547,9 +2411,9 @@
       "source_file": "tools/mcp-improve-mario-pop.mjs",
       "source_location": "L29",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_improve_mario_pop_mjs",
-      "target": "tools_mcp_improve_mario_pop_call",
-      "confidence_score": 1.0
+      "target": "tools_mcp_improve_mario_pop_call"
     },
     {
       "relation": "contains",
@@ -1557,9 +2421,9 @@
       "source_file": "tools/mcp-improve-mario-pop.mjs",
       "source_location": "L36",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_improve_mario_pop_mjs",
-      "target": "tools_mcp_improve_mario_pop_readtext",
-      "confidence_score": 1.0
+      "target": "tools_mcp_improve_mario_pop_readtext"
     },
     {
       "relation": "contains",
@@ -1567,9 +2431,9 @@
       "source_file": "tools/mcp-improve-mario-pop.mjs",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_improve_mario_pop_mjs",
-      "target": "tools_mcp_improve_mario_pop_main",
-      "confidence_score": 1.0
+      "target": "tools_mcp_improve_mario_pop_main"
     },
     {
       "relation": "calls",
@@ -1578,9 +2442,9 @@
       "source_file": "tools/mcp-improve-mario-pop.mjs",
       "source_location": "L31",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_improve_mario_pop_call",
-      "target": "tools_mcp_improve_mario_pop_unwrap",
-      "confidence_score": 1.0
+      "target": "tools_mcp_improve_mario_pop_unwrap"
     },
     {
       "relation": "calls",
@@ -1589,9 +2453,9 @@
       "source_file": "tools/mcp-improve-mario-pop.mjs",
       "source_location": "L63",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_improve_mario_pop_main",
-      "target": "tools_mcp_improve_mario_pop_call",
-      "confidence_score": 1.0
+      "target": "tools_mcp_improve_mario_pop_call"
     },
     {
       "relation": "calls",
@@ -1600,9 +2464,9 @@
       "source_file": "tools/mcp-improve-mario-pop.mjs",
       "source_location": "L103",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_mcp_improve_mario_pop_main",
-      "target": "tools_mcp_improve_mario_pop_readtext",
-      "confidence_score": 1.0
+      "target": "tools_mcp_improve_mario_pop_readtext"
     },
     {
       "relation": "calls",
@@ -1621,9 +2485,9 @@
       "source_file": "tools/project_paths.mjs",
       "source_location": "L11",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_project_paths_mjs",
-      "target": "tools_project_paths_candidates",
-      "confidence_score": 1.0
+      "target": "tools_project_paths_candidates"
     },
     {
       "relation": "contains",
@@ -1631,9 +2495,9 @@
       "source_file": "tools/project_paths.mjs",
       "source_location": "L18",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_project_paths_mjs",
-      "target": "tools_project_paths_hasprojectgodot",
-      "confidence_score": 1.0
+      "target": "tools_project_paths_hasprojectgodot"
     },
     {
       "relation": "contains",
@@ -1641,9 +2505,9 @@
       "source_file": "tools/project_paths.mjs",
       "source_location": "L25",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_project_paths_mjs",
-      "target": "tools_project_paths_resolvemariopopproject",
-      "confidence_score": 1.0
+      "target": "tools_project_paths_resolvemariopopproject"
     },
     {
       "relation": "contains",
@@ -1651,9 +2515,9 @@
       "source_file": "tools/project_paths.mjs",
       "source_location": "L34",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_project_paths_mjs",
-      "target": "tools_project_paths_mariopopasset",
-      "confidence_score": 1.0
+      "target": "tools_project_paths_mariopopasset"
     },
     {
       "relation": "calls",
@@ -1662,9 +2526,9 @@
       "source_file": "tools/project_paths.mjs",
       "source_location": "L27",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_project_paths_resolvemariopopproject",
-      "target": "tools_project_paths_hasprojectgodot",
-      "confidence_score": 1.0
+      "target": "tools_project_paths_hasprojectgodot"
     },
     {
       "relation": "calls",
@@ -1673,8 +2537,108 @@
       "source_file": "tools/project_paths.mjs",
       "source_location": "L35",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "tools_project_paths_mariopopasset",
-      "target": "tools_project_paths_resolvemariopopproject",
+      "target": "tools_project_paths_resolvemariopopproject"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "agents_md",
+      "target": "mario_pop_agents_gitnexus_code_intelligence",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "mario_pop_agents_gitnexus_code_intelligence",
+      "target": "mario_pop_agents_always_do",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "mario_pop_agents_gitnexus_code_intelligence",
+      "target": "mario_pop_agents_never_do",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "mario_pop_agents_gitnexus_code_intelligence",
+      "target": "mario_pop_agents_resources",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "mario_pop_agents_gitnexus_code_intelligence",
+      "target": "mario_pop_agents_cli",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "claude_md",
+      "target": "mario_pop_claude_gitnexus_code_intelligence",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "mario_pop_claude_gitnexus_code_intelligence",
+      "target": "mario_pop_claude_always_do",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "mario_pop_claude_gitnexus_code_intelligence",
+      "target": "mario_pop_claude_never_do",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "mario_pop_claude_gitnexus_code_intelligence",
+      "target": "mario_pop_claude_resources",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CLAUDE.md",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "mario_pop_claude_gitnexus_code_intelligence",
+      "target": "mario_pop_claude_cli",
       "confidence_score": 1.0
     },
     {
@@ -1683,9 +2647,9 @@
       "source_file": "README.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "readme_md",
-      "target": "mario_pop_readme_mario_pop",
-      "confidence_score": 1.0
+      "target": "mario_pop_readme_mario_pop"
     },
     {
       "relation": "contains",
@@ -1693,9 +2657,9 @@
       "source_file": "README.md",
       "source_location": "L5",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mario_pop_readme_mario_pop",
-      "target": "mario_pop_readme_requirements",
-      "confidence_score": 1.0
+      "target": "mario_pop_readme_requirements"
     },
     {
       "relation": "contains",
@@ -1703,9 +2667,9 @@
       "source_file": "README.md",
       "source_location": "L10",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mario_pop_readme_mario_pop",
-      "target": "mario_pop_readme_quick_start",
-      "confidence_score": 1.0
+      "target": "mario_pop_readme_quick_start"
     },
     {
       "relation": "contains",
@@ -1713,9 +2677,9 @@
       "source_file": "README.md",
       "source_location": "L16",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mario_pop_readme_mario_pop",
-      "target": "mario_pop_readme_project_layout",
-      "confidence_score": 1.0
+      "target": "mario_pop_readme_project_layout"
     },
     {
       "relation": "contains",
@@ -1723,9 +2687,9 @@
       "source_file": "README.md",
       "source_location": "L26",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mario_pop_readme_mario_pop",
-      "target": "mario_pop_readme_ai_dev_tooling",
-      "confidence_score": 1.0
+      "target": "mario_pop_readme_ai_dev_tooling"
     },
     {
       "relation": "contains",
@@ -1733,9 +2697,9 @@
       "source_file": "README.md",
       "source_location": "L49",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mario_pop_readme_mario_pop",
-      "target": "mario_pop_readme_license",
-      "confidence_score": 1.0
+      "target": "mario_pop_readme_license"
     },
     {
       "relation": "contains",
@@ -1743,9 +2707,9 @@
       "source_file": "README.md",
       "source_location": "L30",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mario_pop_readme_ai_dev_tooling",
-      "target": "mario_pop_readme_graphify",
-      "confidence_score": 1.0
+      "target": "mario_pop_readme_graphify"
     },
     {
       "relation": "contains",
@@ -1753,9 +2717,9 @@
       "source_file": "README.md",
       "source_location": "L40",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mario_pop_readme_ai_dev_tooling",
-      "target": "mario_pop_readme_gitnexus",
-      "confidence_score": 1.0
+      "target": "mario_pop_readme_gitnexus"
     },
     {
       "relation": "contains",
@@ -1763,9 +2727,9 @@
       "source_file": "README.md",
       "source_location": "L32",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mario_pop_readme_graphify",
-      "target": "mario_pop_readme_codeblock_1",
-      "confidence_score": 1.0
+      "target": "mario_pop_readme_codeblock_1"
     },
     {
       "relation": "contains",
@@ -1773,8 +2737,788 @@
       "source_file": "README.md",
       "source_location": "L42",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "mario_pop_readme_gitnexus",
-      "target": "mario_pop_readme_codeblock_2",
+      "target": "mario_pop_readme_codeblock_2"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "claude_skills_gitnexus_gitnexus_cli_skill_md",
+      "target": "gitnexus_cli_skill_gitnexus_cli_commands",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_gitnexus_cli_commands",
+      "target": "gitnexus_cli_skill_commands",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L74",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_gitnexus_cli_commands",
+      "target": "gitnexus_cli_skill_after_indexing",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L79",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_gitnexus_cli_commands",
+      "target": "gitnexus_cli_skill_troubleshooting",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_commands",
+      "target": "gitnexus_cli_skill_analyze_build_or_refresh_the_index",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_commands",
+      "target": "gitnexus_cli_skill_status_check_index_freshness",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_commands",
+      "target": "gitnexus_cli_skill_clean_delete_the_index",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_commands",
+      "target": "gitnexus_cli_skill_wiki_generate_documentation_from_the_graph",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_commands",
+      "target": "gitnexus_cli_skill_list_show_all_indexed_repos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_analyze_build_or_refresh_the_index",
+      "target": "gitnexus_cli_skill_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_status_check_index_freshness",
+      "target": "gitnexus_cli_skill_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_clean_delete_the_index",
+      "target": "gitnexus_cli_skill_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_wiki_generate_documentation_from_the_graph",
+      "target": "gitnexus_cli_skill_codeblock_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-cli/SKILL.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "gitnexus_cli_skill_list_show_all_indexed_repos",
+      "target": "gitnexus_cli_skill_codeblock_5",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "claude_skills_gitnexus_gitnexus_debugging_skill_md",
+      "target": "gitnexus_debugging_skill_debugging_with_gitnexus",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_debugging_with_gitnexus",
+      "target": "gitnexus_debugging_skill_when_to_use",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_debugging_with_gitnexus",
+      "target": "gitnexus_debugging_skill_workflow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_debugging_with_gitnexus",
+      "target": "gitnexus_debugging_skill_checklist",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_debugging_with_gitnexus",
+      "target": "gitnexus_debugging_skill_debugging_patterns",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_debugging_with_gitnexus",
+      "target": "gitnexus_debugging_skill_tools",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_debugging_with_gitnexus",
+      "target": "gitnexus_debugging_skill_example_payment_endpoint_returns_500_intermittently",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_workflow",
+      "target": "gitnexus_debugging_skill_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_checklist",
+      "target": "gitnexus_debugging_skill_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L53",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_tools",
+      "target": "gitnexus_debugging_skill_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L61",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_tools",
+      "target": "gitnexus_debugging_skill_codeblock_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L70",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_tools",
+      "target": "gitnexus_debugging_skill_codeblock_5",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-debugging/SKILL.md",
+      "source_location": "L77",
+      "weight": 1.0,
+      "source": "gitnexus_debugging_skill_example_payment_endpoint_returns_500_intermittently",
+      "target": "gitnexus_debugging_skill_codeblock_6",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "claude_skills_gitnexus_gitnexus_exploring_skill_md",
+      "target": "gitnexus_exploring_skill_exploring_codebases_with_gitnexus",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "gitnexus_exploring_skill_exploring_codebases_with_gitnexus",
+      "target": "gitnexus_exploring_skill_when_to_use",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "gitnexus_exploring_skill_exploring_codebases_with_gitnexus",
+      "target": "gitnexus_exploring_skill_workflow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "gitnexus_exploring_skill_exploring_codebases_with_gitnexus",
+      "target": "gitnexus_exploring_skill_checklist",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "gitnexus_exploring_skill_exploring_codebases_with_gitnexus",
+      "target": "gitnexus_exploring_skill_resources",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "gitnexus_exploring_skill_exploring_codebases_with_gitnexus",
+      "target": "gitnexus_exploring_skill_tools",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L67",
+      "weight": 1.0,
+      "source": "gitnexus_exploring_skill_exploring_codebases_with_gitnexus",
+      "target": "gitnexus_exploring_skill_example_how_does_payment_processing_work",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "gitnexus_exploring_skill_workflow",
+      "target": "gitnexus_exploring_skill_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "gitnexus_exploring_skill_checklist",
+      "target": "gitnexus_exploring_skill_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "gitnexus_exploring_skill_tools",
+      "target": "gitnexus_exploring_skill_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "gitnexus_exploring_skill_tools",
+      "target": "gitnexus_exploring_skill_codeblock_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-exploring/SKILL.md",
+      "source_location": "L69",
+      "weight": 1.0,
+      "source": "gitnexus_exploring_skill_example_how_does_payment_processing_work",
+      "target": "gitnexus_exploring_skill_codeblock_5",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "claude_skills_gitnexus_gitnexus_guide_skill_md",
+      "target": "gitnexus_guide_skill_gitnexus_guide",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "gitnexus_guide_skill_gitnexus_guide",
+      "target": "gitnexus_guide_skill_always_start_here",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "gitnexus_guide_skill_gitnexus_guide",
+      "target": "gitnexus_guide_skill_skills",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "gitnexus_guide_skill_gitnexus_guide",
+      "target": "gitnexus_guide_skill_tools_reference",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "gitnexus_guide_skill_gitnexus_guide",
+      "target": "gitnexus_guide_skill_resources_reference",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "gitnexus_guide_skill_gitnexus_guide",
+      "target": "gitnexus_guide_skill_graph_schema",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-guide/SKILL.md",
+      "source_location": "L61",
+      "weight": 1.0,
+      "source": "gitnexus_guide_skill_graph_schema",
+      "target": "gitnexus_guide_skill_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "claude_skills_gitnexus_gitnexus_impact_analysis_skill_md",
+      "target": "gitnexus_impact_analysis_skill_impact_analysis_with_gitnexus",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_impact_analysis_with_gitnexus",
+      "target": "gitnexus_impact_analysis_skill_when_to_use",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_impact_analysis_with_gitnexus",
+      "target": "gitnexus_impact_analysis_skill_workflow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_impact_analysis_with_gitnexus",
+      "target": "gitnexus_impact_analysis_skill_checklist",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_impact_analysis_with_gitnexus",
+      "target": "gitnexus_impact_analysis_skill_understanding_output",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_impact_analysis_with_gitnexus",
+      "target": "gitnexus_impact_analysis_skill_risk_assessment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_impact_analysis_with_gitnexus",
+      "target": "gitnexus_impact_analysis_skill_tools",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L86",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_impact_analysis_with_gitnexus",
+      "target": "gitnexus_impact_analysis_skill_example_what_breaks_if_i_change_validateuser",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_workflow",
+      "target": "gitnexus_impact_analysis_skill_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_checklist",
+      "target": "gitnexus_impact_analysis_skill_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_tools",
+      "target": "gitnexus_impact_analysis_skill_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L78",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_tools",
+      "target": "gitnexus_impact_analysis_skill_codeblock_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md",
+      "source_location": "L88",
+      "weight": 1.0,
+      "source": "gitnexus_impact_analysis_skill_example_what_breaks_if_i_change_validateuser",
+      "target": "gitnexus_impact_analysis_skill_codeblock_5",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "claude_skills_gitnexus_gitnexus_refactoring_skill_md",
+      "target": "gitnexus_refactoring_skill_refactoring_with_gitnexus",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_refactoring_with_gitnexus",
+      "target": "gitnexus_refactoring_skill_when_to_use",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_refactoring_with_gitnexus",
+      "target": "gitnexus_refactoring_skill_workflow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_refactoring_with_gitnexus",
+      "target": "gitnexus_refactoring_skill_checklists",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_refactoring_with_gitnexus",
+      "target": "gitnexus_refactoring_skill_tools",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_refactoring_with_gitnexus",
+      "target": "gitnexus_refactoring_skill_risk_rules",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L106",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_refactoring_with_gitnexus",
+      "target": "gitnexus_refactoring_skill_example_rename_validateuser_to_authenticateuser",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_workflow",
+      "target": "gitnexus_refactoring_skill_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_checklists",
+      "target": "gitnexus_refactoring_skill_rename_symbol",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_checklists",
+      "target": "gitnexus_refactoring_skill_extract_module",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_checklists",
+      "target": "gitnexus_refactoring_skill_split_function_service",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_rename_symbol",
+      "target": "gitnexus_refactoring_skill_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_extract_module",
+      "target": "gitnexus_refactoring_skill_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_split_function_service",
+      "target": "gitnexus_refactoring_skill_codeblock_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_tools",
+      "target": "gitnexus_refactoring_skill_codeblock_5",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_tools",
+      "target": "gitnexus_refactoring_skill_codeblock_6",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_tools",
+      "target": "gitnexus_refactoring_skill_codeblock_7",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L92",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_tools",
+      "target": "gitnexus_refactoring_skill_codeblock_8",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".claude/skills/gitnexus/gitnexus-refactoring/SKILL.md",
+      "source_location": "L108",
+      "weight": 1.0,
+      "source": "gitnexus_refactoring_skill_example_rename_validateuser_to_authenticateuser",
+      "target": "gitnexus_refactoring_skill_codeblock_9",
       "confidence_score": 1.0
     },
     {
@@ -1783,9 +3527,9 @@
       "source_file": "addons/terravolt_mcp/README.md",
       "source_location": "L1",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "addons_terravolt_mcp_readme_md",
-      "target": "terravolt_mcp_readme_terravolt_mcp_godot_4_addon",
-      "confidence_score": 1.0
+      "target": "terravolt_mcp_readme_terravolt_mcp_godot_4_addon"
     },
     {
       "relation": "contains",
@@ -1793,9 +3537,9 @@
       "source_file": "addons/terravolt_mcp/README.md",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "terravolt_mcp_readme_terravolt_mcp_godot_4_addon",
-      "target": "terravolt_mcp_readme_requirements",
-      "confidence_score": 1.0
+      "target": "terravolt_mcp_readme_requirements"
     },
     {
       "relation": "contains",
@@ -1803,9 +3547,9 @@
       "source_file": "addons/terravolt_mcp/README.md",
       "source_location": "L26",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "terravolt_mcp_readme_terravolt_mcp_godot_4_addon",
-      "target": "terravolt_mcp_readme_link_into_a_godot_dev_project",
-      "confidence_score": 1.0
+      "target": "terravolt_mcp_readme_link_into_a_godot_dev_project"
     },
     {
       "relation": "contains",
@@ -1813,9 +3557,9 @@
       "source_file": "addons/terravolt_mcp/README.md",
       "source_location": "L51",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "terravolt_mcp_readme_terravolt_mcp_godot_4_addon",
-      "target": "terravolt_mcp_readme_editor_usage",
-      "confidence_score": 1.0
+      "target": "terravolt_mcp_readme_editor_usage"
     },
     {
       "relation": "contains",
@@ -1823,9 +3567,9 @@
       "source_file": "addons/terravolt_mcp/README.md",
       "source_location": "L57",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "terravolt_mcp_readme_terravolt_mcp_godot_4_addon",
-      "target": "terravolt_mcp_readme_phase_map",
-      "confidence_score": 1.0
+      "target": "terravolt_mcp_readme_phase_map"
     },
     {
       "relation": "contains",
@@ -1833,9 +3577,9 @@
       "source_file": "addons/terravolt_mcp/README.md",
       "source_location": "L68",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "terravolt_mcp_readme_terravolt_mcp_godot_4_addon",
-      "target": "terravolt_mcp_readme_files",
-      "confidence_score": 1.0
+      "target": "terravolt_mcp_readme_files"
     },
     {
       "relation": "contains",
@@ -1843,9 +3587,9 @@
       "source_file": "addons/terravolt_mcp/README.md",
       "source_location": "L82",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "terravolt_mcp_readme_terravolt_mcp_godot_4_addon",
-      "target": "terravolt_mcp_readme_headless_driver_notes",
-      "confidence_score": 1.0
+      "target": "terravolt_mcp_readme_headless_driver_notes"
     },
     {
       "relation": "contains",
@@ -1853,9 +3597,9 @@
       "source_file": "addons/terravolt_mcp/README.md",
       "source_location": "L92",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "terravolt_mcp_readme_terravolt_mcp_godot_4_addon",
-      "target": "terravolt_mcp_readme_automated_tests",
-      "confidence_score": 1.0
+      "target": "terravolt_mcp_readme_automated_tests"
     },
     {
       "relation": "contains",
@@ -1863,9 +3607,9 @@
       "source_file": "addons/terravolt_mcp/README.md",
       "source_location": "L103",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "terravolt_mcp_readme_terravolt_mcp_godot_4_addon",
-      "target": "terravolt_mcp_readme_operational_constants",
-      "confidence_score": 1.0
+      "target": "terravolt_mcp_readme_operational_constants"
     },
     {
       "relation": "contains",
@@ -1873,9 +3617,9 @@
       "source_file": "addons/terravolt_mcp/README.md",
       "source_location": "L35",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "terravolt_mcp_readme_link_into_a_godot_dev_project",
-      "target": "terravolt_mcp_readme_codeblock_1",
-      "confidence_score": 1.0
+      "target": "terravolt_mcp_readme_codeblock_1"
     },
     {
       "relation": "contains",
@@ -1883,9 +3627,9 @@
       "source_file": "addons/terravolt_mcp/README.md",
       "source_location": "L41",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "terravolt_mcp_readme_link_into_a_godot_dev_project",
-      "target": "terravolt_mcp_readme_codeblock_2",
-      "confidence_score": 1.0
+      "target": "terravolt_mcp_readme_codeblock_2"
     },
     {
       "relation": "contains",
@@ -1893,10 +3637,11 @@
       "source_file": "addons/terravolt_mcp/README.md",
       "source_location": "L47",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "terravolt_mcp_readme_link_into_a_godot_dev_project",
-      "target": "terravolt_mcp_readme_codeblock_3",
-      "confidence_score": 1.0
+      "target": "terravolt_mcp_readme_codeblock_3"
     }
   ],
-  "hyperedges": []
+  "hyperedges": [],
+  "built_at_commit": "f8baf0b4f1758e12f6852100a27153ee35d06a11"
 }
