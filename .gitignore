@@ -9,10 +9,3 @@ Thumbs.db
 *.swp
 *.swo
 *~
-
-# Graphify local-only artifacts
-graphify-out/manifest.json
-graphify-out/cost.json
-
-# GitNexus local index (regenerate with: npx gitnexus analyze)
-.gitnexus/
