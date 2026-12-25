@@ -1,0 +1,156 @@
+[gd_scene format=3 uid="uid://deamktoxpqhvo"]
+
+[ext_resource type="PackedScene" uid="uid://cwoqqgesbmkie" path="res://scenes/backdrop.tscn" id="backdrop"]
+[ext_resource type="Script" uid="uid://dpclpjloramua" path="res://scripts/game_button.gd" id="button"]
+[ext_resource type="Script" uid="uid://du6a0jqavihp2" path="res://scripts/ending.gd" id="script"]
+[ext_resource type="Theme" uid="uid://bqe6cpdjxf2r1" path="res://assets/game/ui/theme.tres" id="theme"]
+
+[sub_resource type="Gradient" id="colors"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(0, 0.25, 0.5, 0.75)
+colors = PackedColorArray(1, 0.8, 0.1, 1, 0.91, 0.42, 0.09, 1, 0.12, 0.65, 0.89, 1, 0.49, 0.75, 0.12, 1)
+
+[node name="Ending" type="Node2D" unique_id=1108004114]
+script = ExtResource("script")
+
+[node name="Backdrop" parent="." unique_id=340218295 instance=ExtResource("backdrop")]
+map_text = "name: Ending
+ground: snow
+
+....................
+....................
+....................
+....................
+....................
+....................
+....................
+....................
+....................
+..P.,..........;.F..
+####################
+####################"
+is_happy = true
+
+[node name="Ui" type="CanvasLayer" parent="." unique_id=899947567]
+
+[node name="Confetti" type="CPUParticles2D" parent="Ui" unique_id=255275100]
+position = Vector2(640, -20)
+amount = 70
+lifetime = 6.0
+preprocess = 6.0
+emission_shape = 3
+emission_rect_extents = Vector2(660, 4)
+direction = Vector2(0, 1)
+spread = 25.0
+gravity = Vector2(0, 14)
+initial_velocity_min = 70.0
+initial_velocity_max = 130.0
+angular_velocity_min = -160.0
+angular_velocity_max = 160.0
+angle_max = 90.0
+scale_amount_min = 7.0
+scale_amount_max = 13.0
+color_initial_ramp = SubResource("colors")
+
+[node name="Panel" type="PanelContainer" parent="Ui" unique_id=1810879795]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("theme")
+
+[node name="Rows" type="VBoxContainer" parent="Ui/Panel" unique_id=1596477629]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Heading" type="Label" parent="Ui/Panel/Rows" unique_id=432093146]
+layout_mode = 2
+theme_type_variation = &"Heading"
+text = "You made it!"
+horizontal_alignment = 1
+
+[node name="Words" type="Label" parent="Ui/Panel/Rows" unique_id=1670269869]
+layout_mode = 2
+text = "Your best results in all levels together"
+horizontal_alignment = 1
+
+[node name="Table" type="GridContainer" parent="Ui/Panel/Rows" unique_id=450362230]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/h_separation = 60
+theme_override_constants/v_separation = 4
+columns = 2
+
+[node name="TimeName" type="Label" parent="Ui/Panel/Rows/Table" unique_id=868844152]
+layout_mode = 2
+theme_type_variation = &"Value"
+text = "Time"
+
+[node name="Time" type="Label" parent="Ui/Panel/Rows/Table" unique_id=1080560513]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"Value"
+text = "0"
+horizontal_alignment = 2
+
+[node name="CoinsName" type="Label" parent="Ui/Panel/Rows/Table" unique_id=922620750]
+layout_mode = 2
+theme_type_variation = &"Value"
+text = "Coins"
+
+[node name="Coins" type="Label" parent="Ui/Panel/Rows/Table" unique_id=1665693277]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"Value"
+text = "0"
+horizontal_alignment = 2
+
+[node name="GemsName" type="Label" parent="Ui/Panel/Rows/Table" unique_id=2143277223]
+layout_mode = 2
+theme_type_variation = &"Value"
+text = "Gems"
+
+[node name="Gems" type="Label" parent="Ui/Panel/Rows/Table" unique_id=138225230]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"Value"
+text = "0"
+horizontal_alignment = 2
+
+[node name="StarsName" type="Label" parent="Ui/Panel/Rows/Table" unique_id=1663505819]
+layout_mode = 2
+theme_type_variation = &"Value"
+text = "Stars"
+
+[node name="Stars" type="Label" parent="Ui/Panel/Rows/Table" unique_id=1947861895]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"Value"
+text = "0"
+horizontal_alignment = 2
+
+[node name="ScoreName" type="Label" parent="Ui/Panel/Rows/Table" unique_id=946805382]
+layout_mode = 2
+theme_type_variation = &"Value"
+text = "Score"
+
+[node name="Score" type="Label" parent="Ui/Panel/Rows/Table" unique_id=25447861]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"Value"
+text = "0"
+horizontal_alignment = 2
+
+[node name="Title" type="Button" parent="Ui/Panel/Rows" unique_id=1270689670]
+layout_mode = 2
+text = "Back to title"
+script = ExtResource("button")
+
+[node name="Credits" type="Label" parent="Ui/Panel/Rows" unique_id=1082359494]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "Thanks for playing!  Art: Kenney (CC0)  Music: Louswan, OpenGameArt (CC0)"
+horizontal_alignment = 1

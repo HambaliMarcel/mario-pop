@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cwoqqgesbmkie"]
+
+[ext_resource type="Script" uid="uid://b14vjll8se2uo" path="res://scripts/background.gd" id="background"]
+[ext_resource type="PackedScene" uid="uid://boe2hlmwvr3qn" path="res://scenes/player.tscn" id="player"]
+[ext_resource type="Script" uid="uid://6p1j7ujhnjm4" path="res://scripts/backdrop.gd" id="script"]
+
+[node name="Backdrop" type="Node2D" unique_id=1477935242]
+script = ExtResource("script")
+
+[node name="Background" type="Node2D" parent="." unique_id=1057319768]
+script = ExtResource("background")
+
+[node name="World" type="Node2D" parent="." unique_id=1520846155]
+
+[node name="Player" parent="." unique_id=823512177 instance=ExtResource("player")]
+
+[node name="Camera" type="Camera2D" parent="." unique_id=1557920692]
+zoom = Vector2(0.5, 0.5)
+process_callback = 0

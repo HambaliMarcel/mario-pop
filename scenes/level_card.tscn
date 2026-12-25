@@ -1,0 +1,109 @@
+[gd_scene format=3 uid="uid://l7vy5144rqa3"]
+
+[ext_resource type="Texture2D" uid="uid://skwn4fj6q4x4" path="res://assets/game/ui/coin.png" id="coin"]
+[ext_resource type="Texture2D" uid="uid://bwcmc8b5jbg2a" path="res://assets/game/ui/lock.png" id="lock"]
+[ext_resource type="Script" uid="uid://b0pup8ppyv3kp" path="res://scripts/level_card.gd" id="script"]
+[ext_resource type="Texture2D" uid="uid://gt3h8r8n5aaa" path="res://assets/game/ui/star.png" id="star"]
+
+[node name="LevelCard" type="Button" unique_id=1112976857]
+custom_minimum_size = Vector2(340, 352)
+script = ExtResource("script")
+
+[node name="Rows" type="VBoxContainer" parent="." unique_id=995523781]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = -16.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="Picture" type="Control" parent="Rows" unique_id=1557194670]
+custom_minimum_size = Vector2(0, 194)
+clip_contents = true
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Lock" type="TextureRect" parent="Rows/Picture" unique_id=1721664475]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -36.0
+offset_top = -36.0
+offset_right = 36.0
+offset_bottom = 36.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("lock")
+expand_mode = 1
+
+[node name="Name" type="Label" parent="Rows" unique_id=2048684204]
+layout_mode = 2
+theme_type_variation = &"HudLabel"
+theme_override_font_sizes/font_size = 30
+text = "1  Green Hills"
+horizontal_alignment = 1
+
+[node name="Stars" type="HBoxContainer" parent="Rows" unique_id=1797559750]
+layout_mode = 2
+mouse_filter = 2
+alignment = 1
+
+[node name="Star1" type="TextureRect" parent="Rows/Stars" unique_id=1043991955]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("star")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Star2" type="TextureRect" parent="Rows/Stars" unique_id=557166509]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("star")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Star3" type="TextureRect" parent="Rows/Stars" unique_id=1906111926]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("star")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Best" type="HBoxContainer" parent="Rows" unique_id=881579841]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="Time" type="Label" parent="Rows/Best" unique_id=1535293481]
+layout_mode = 2
+theme_type_variation = &"HudLabel"
+theme_override_font_sizes/font_size = 28
+text = "0:00.0"
+
+[node name="Coin" type="TextureRect" parent="Rows/Best" unique_id=1404085492]
+custom_minimum_size = Vector2(36, 36)
+layout_mode = 2
+mouse_filter = 2
+texture = ExtResource("coin")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Coins" type="Label" parent="Rows/Best" unique_id=453477291]
+layout_mode = 2
+theme_type_variation = &"HudLabel"
+theme_override_font_sizes/font_size = 28
+text = "0/0"

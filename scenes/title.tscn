@@ -1,0 +1,160 @@
+[gd_scene format=3 uid="uid://7tyv8g5fi7yy"]
+
+[ext_resource type="PackedScene" uid="uid://cwoqqgesbmkie" path="res://scenes/backdrop.tscn" id="backdrop"]
+[ext_resource type="Script" uid="uid://dpclpjloramua" path="res://scripts/game_button.gd" id="button"]
+[ext_resource type="Texture2D" uid="uid://pnhq6crdtu3y" path="res://assets/game/ui/face.png" id="face"]
+[ext_resource type="Script" uid="uid://cesxyhxeycwda" path="res://scripts/title.gd" id="script"]
+[ext_resource type="PackedScene" uid="uid://bht5e38sye7yv" path="res://scenes/settings_panel.tscn" id="settings"]
+[ext_resource type="Theme" uid="uid://bqe6cpdjxf2r1" path="res://assets/game/ui/theme.tres" id="theme"]
+
+[node name="Title" type="Node2D" unique_id=1444065781]
+script = ExtResource("script")
+
+[node name="Backdrop" parent="." unique_id=1126416727 instance=ExtResource("backdrop")]
+map_text = "name: Title
+ground: grass
+
+....................
+....................
+....................
+....................
+....................
+....................
+................o.o.
+...............o...o
+................====
+..P,.;............s.
+####################
+####################"
+
+[node name="Ui" type="CanvasLayer" parent="." unique_id=1369405194]
+
+[node name="Logo" type="HBoxContainer" parent="Ui" unique_id=287732210]
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 40.0
+grow_horizontal = 2
+theme = ExtResource("theme")
+theme_override_constants/separation = -2
+alignment = 1
+
+[node name="L0" type="Label" parent="Ui/Logo" unique_id=657007644]
+layout_mode = 2
+theme_type_variation = &"HudLabel"
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 34
+theme_override_font_sizes/font_size = 150
+text = "M"
+
+[node name="L1" type="Label" parent="Ui/Logo" unique_id=918865123]
+layout_mode = 2
+theme_type_variation = &"HudLabel"
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 34
+theme_override_font_sizes/font_size = 150
+text = "A"
+
+[node name="L2" type="Label" parent="Ui/Logo" unique_id=312823438]
+layout_mode = 2
+theme_type_variation = &"HudLabel"
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 34
+theme_override_font_sizes/font_size = 150
+text = "R"
+
+[node name="L3" type="Label" parent="Ui/Logo" unique_id=412444765]
+layout_mode = 2
+theme_type_variation = &"HudLabel"
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 34
+theme_override_font_sizes/font_size = 150
+text = "I"
+
+[node name="L4" type="Label" parent="Ui/Logo" unique_id=1793695544]
+layout_mode = 2
+theme_type_variation = &"HudLabel"
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 34
+theme_override_font_sizes/font_size = 150
+text = "O"
+
+[node name="Gap" type="Control" parent="Ui/Logo" unique_id=1695691305]
+custom_minimum_size = Vector2(36, 0)
+layout_mode = 2
+
+[node name="L5" type="Label" parent="Ui/Logo" unique_id=1685768444]
+layout_mode = 2
+theme_type_variation = &"HudLabel"
+theme_override_colors/font_color = Color(1, 0.8, 0.1, 1)
+theme_override_constants/outline_size = 34
+theme_override_font_sizes/font_size = 150
+text = "P"
+
+[node name="Face" type="TextureRect" parent="Ui/Logo" unique_id=1103346283]
+custom_minimum_size = Vector2(150, 150)
+layout_mode = 2
+texture = ExtResource("face")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="L7" type="Label" parent="Ui/Logo" unique_id=1388695319]
+layout_mode = 2
+theme_type_variation = &"HudLabel"
+theme_override_colors/font_color = Color(1, 0.8, 0.1, 1)
+theme_override_constants/outline_size = 34
+theme_override_font_sizes/font_size = 150
+text = "P"
+
+[node name="Menu" type="VBoxContainer" parent="Ui" unique_id=1074935829]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -150.0
+offset_top = -440.0
+offset_right = 150.0
+offset_bottom = -170.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("theme")
+theme_override_constants/separation = 14
+
+[node name="Play" type="Button" parent="Ui/Menu" unique_id=267262571]
+layout_mode = 2
+text = "Play"
+script = ExtResource("button")
+
+[node name="Levels" type="Button" parent="Ui/Menu" unique_id=311594256]
+layout_mode = 2
+text = "Levels"
+script = ExtResource("button")
+
+[node name="Settings" type="Button" parent="Ui/Menu" unique_id=314259824]
+layout_mode = 2
+text = "Settings"
+script = ExtResource("button")
+
+[node name="Quit" type="Button" parent="Ui/Menu" unique_id=1650126161]
+layout_mode = 2
+text = "Quit"
+script = ExtResource("button")
+
+[node name="Settings" parent="Ui" unique_id=1691599209 instance=ExtResource("settings")]
+offset_top = 58.0
+offset_bottom = 58.0
+
+[node name="Credits" type="Label" parent="Ui" unique_id=1066689075]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -40.0
+offset_bottom = -12.0
+grow_horizontal = 2
+grow_vertical = 0
+theme = ExtResource("theme")
+theme_override_colors/font_color = Color(1, 1, 1, 0.9)
+theme_override_font_sizes/font_size = 16
+text = "Art: Kenney (CC0)   Music: Louswan, OpenGameArt (CC0)"
+horizontal_alignment = 1
