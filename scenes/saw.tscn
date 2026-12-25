@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://b3ldh7diboymj"]
+
+[ext_resource type="Texture2D" uid="uid://qsvbl1mouwv1" path="res://assets/game/enemies/sawHalf_dead.png" id="dead"]
+[ext_resource type="Texture2D" uid="uid://7j1vy37rgcb" path="res://assets/game/enemies/sawHalf.png" id="move1"]
+[ext_resource type="Texture2D" uid="uid://calb26y5u803h" path="res://assets/game/enemies/sawHalf_move.png" id="move2"]
+[ext_resource type="Script" uid="uid://sw5amf7ji8aq" path="res://scripts/enemy.gd" id="script"]
+
+[sub_resource type="RectangleShape2D" id="shape"]
+size = Vector2(92, 44)
+
+[sub_resource type="SpriteFrames" id="frames"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("dead")
+}],
+"loop": 1,
+"name": &"dead",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("move1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("move2")
+}],
+"loop": 1,
+"name": &"move",
+"speed": 14.0
+}]
+
+[node name="Saw" type="Area2D" unique_id=1839550710]
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("script")
+speed = 260.0
+can_be_stomped = false
+
+[node name="Shape" type="CollisionShape2D" parent="." unique_id=1309715503]
+position = Vector2(0, -22)
+shape = SubResource("shape")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1297577277]
+position = Vector2(0, -64)
+sprite_frames = SubResource("frames")
+animation = &"move"
+autoplay = "move"

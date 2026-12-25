@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://dra5j06ib8vb8"]
+
+[ext_resource type="Texture2D" uid="uid://df7au858xmc7u" path="res://assets/game/enemies/slimePurple_dead.png" id="dead"]
+[ext_resource type="Texture2D" uid="uid://brs7k8q3n8hcj" path="res://assets/game/enemies/slimePurple.png" id="move1"]
+[ext_resource type="Texture2D" uid="uid://b41osd46o882u" path="res://assets/game/enemies/slimePurple_move.png" id="move2"]
+[ext_resource type="Script" uid="uid://sw5amf7ji8aq" path="res://scripts/enemy.gd" id="script"]
+
+[sub_resource type="RectangleShape2D" id="shape"]
+size = Vector2(80, 50)
+
+[sub_resource type="SpriteFrames" id="frames"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("dead")
+}],
+"loop": 1,
+"name": &"dead",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("move1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("move2")
+}],
+"loop": 1,
+"name": &"move",
+"speed": 4.0
+}]
+
+[node name="Slime" type="Area2D" unique_id=791332264]
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("script")
+speed = 130.0
+
+[node name="Shape" type="CollisionShape2D" parent="." unique_id=1746640234]
+position = Vector2(0, -26)
+shape = SubResource("shape")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=1019850256]
+position = Vector2(0, -64)
+sprite_frames = SubResource("frames")
+animation = &"move"
+autoplay = "move"
