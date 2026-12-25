@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cwgrsi43es81w"]
+
+[ext_resource type="Shader" uid="uid://bjplupq3q5em5" path="res://assets/game/ui/circle.gdshader" id="circle"]
+[ext_resource type="Script" uid="uid://c7p316gew5mj7" path="res://scripts/screens.gd" id="script"]
+
+[sub_resource type="ShaderMaterial" id="material"]
+shader = ExtResource("circle")
+
+[node name="Screens" type="CanvasLayer" unique_id=160492239]
+process_mode = 3
+layer = 10
+script = ExtResource("script")
+
+[node name="Cover" type="ColorRect" parent="." unique_id=1335383702]
+material = SubResource("material")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.133, 0.204, 0.235, 1)

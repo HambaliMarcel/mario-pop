@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://bht5e38sye7yv"]
+
+[ext_resource type="Script" uid="uid://dpclpjloramua" path="res://scripts/game_button.gd" id="button"]
+[ext_resource type="Script" uid="uid://dj8vg64yojv17" path="res://scripts/settings_panel.gd" id="script"]
+[ext_resource type="Theme" uid="uid://bqe6cpdjxf2r1" path="res://assets/game/ui/theme.tres" id="theme"]
+
+[node name="Settings" type="PanelContainer" unique_id=599192411]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("theme")
+script = ExtResource("script")
+
+[node name="Rows" type="VBoxContainer" parent="." unique_id=622175583]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Heading" type="Label" parent="Rows" unique_id=638857239]
+layout_mode = 2
+theme_type_variation = &"Heading"
+text = "Settings"
+horizontal_alignment = 1
+
+[node name="Music" type="HBoxContainer" parent="Rows" unique_id=1150974681]
+layout_mode = 2
+
+[node name="Name" type="Label" parent="Rows/Music" unique_id=1780310859]
+custom_minimum_size = Vector2(170, 0)
+layout_mode = 2
+theme_type_variation = &"Value"
+text = "Music"
+
+[node name="Slider" type="HSlider" parent="Rows/Music" unique_id=1214970910]
+custom_minimum_size = Vector2(300, 48)
+layout_mode = 2
+size_flags_vertical = 4
+max_value = 1.0
+step = 0.1
+
+[node name="Effects" type="HBoxContainer" parent="Rows" unique_id=427805839]
+layout_mode = 2
+
+[node name="Name" type="Label" parent="Rows/Effects" unique_id=948276265]
+custom_minimum_size = Vector2(170, 0)
+layout_mode = 2
+theme_type_variation = &"Value"
+text = "Effects"
+
+[node name="Slider" type="HSlider" parent="Rows/Effects" unique_id=1734255069]
+custom_minimum_size = Vector2(300, 48)
+layout_mode = 2
+size_flags_vertical = 4
+max_value = 1.0
+step = 0.1
+
+[node name="Fullscreen" type="Button" parent="Rows" unique_id=1914735391]
+layout_mode = 2
+text = "Fullscreen: off"
+script = ExtResource("button")
+
+[node name="Back" type="Button" parent="Rows" unique_id=67182043]
+layout_mode = 2
+text = "Back"
+script = ExtResource("button")
