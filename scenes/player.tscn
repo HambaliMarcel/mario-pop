@@ -1,50 +1,112 @@
-[gd_scene load_steps=8 format=3 uid="uid://laminer_player01"]
+[gd_scene format=3 uid="uid://boe2hlmwvr3qn"]
 
-[ext_resource type="Script" path="res://scripts/player.gd" id="1_player"]
-[ext_resource type="Texture2D" path="res://assets/game/player/alienGreen_stand.png" id="2_stand"]
-[ext_resource type="Texture2D" path="res://assets/game/player/alienGreen_walk1.png" id="3_walk1"]
-[ext_resource type="Texture2D" path="res://assets/game/player/alienGreen_walk2.png" id="4_walk2"]
-[ext_resource type="Texture2D" path="res://assets/game/player/alienGreen_jump.png" id="5_jump"]
+[ext_resource type="Texture2D" uid="uid://csr6a3rkmf6sk" path="res://assets/game/player/alienGreen_front.png" id="front"]
+[ext_resource type="Texture2D" uid="uid://c1h2lumd6t0ad" path="res://assets/game/player/alienGreen_hit.png" id="hit"]
+[ext_resource type="Texture2D" uid="uid://cvht705336xag" path="res://assets/game/player/alienGreen_jump.png" id="jump"]
+[ext_resource type="Script" uid="uid://b6815wiw7u7oc" path="res://scripts/player.gd" id="script"]
+[ext_resource type="Curve" uid="uid://b8r5qid05yxo2" path="res://assets/game/ui/shrink.tres" id="shrink"]
+[ext_resource type="Texture2D" uid="uid://ctwmfgeb850a2" path="res://assets/game/ui/spark.png" id="spark"]
+[ext_resource type="Texture2D" uid="uid://ctujytnq1gd67" path="res://assets/game/player/alienGreen_stand.png" id="stand"]
+[ext_resource type="Texture2D" uid="uid://ufmgxp2ujqo7" path="res://assets/game/player/alienGreen_swim1.png" id="swim1"]
+[ext_resource type="Texture2D" uid="uid://drfnnpqeyqfko" path="res://assets/game/player/alienGreen_walk1.png" id="walk1"]
+[ext_resource type="Texture2D" uid="uid://3mas8m6p4rg3" path="res://assets/game/player/alienGreen_walk2.png" id="walk2"]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_player"]
+[sub_resource type="RectangleShape2D" id="body"]
+size = Vector2(68, 124)
+
+[sub_resource type="SpriteFrames" id="frames"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_stand")
+"texture": ExtResource("front")
 }],
-"loop": true,
+"loop": 1,
+"name": &"cheer",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("swim1")
+}],
+"loop": 1,
+"name": &"dash",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("hit")
+}],
+"loop": 1,
+"name": &"hurt",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("stand")
+}],
+"loop": 1,
 "name": &"idle",
 "speed": 5.0
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("3_walk1")
-}, {
-"duration": 1.0,
-"texture": ExtResource("4_walk2")
+"texture": ExtResource("jump")
 }],
-"loop": true,
-"name": &"walk",
-"speed": 9.0
+"loop": 1,
+"name": &"jump",
+"speed": 5.0
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("5_jump")
+"texture": ExtResource("walk1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("walk2")
 }],
-"loop": true,
-"name": &"jump",
-"speed": 5.0
+"loop": 1,
+"name": &"run",
+"speed": 9.0
 }]
 
-[node name="Player" type="CharacterBody2D" groups=["player"]]
-floor_stop_on_slope = true
-script = ExtResource("1_player")
+[sub_resource type="RectangleShape2D" id="touch"]
+size = Vector2(60, 112)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="Player" type="CharacterBody2D" unique_id=895526466]
+collision_layer = 2
+floor_constant_speed = true
+floor_snap_length = 24.0
+platform_on_leave = 1
+script = ExtResource("script")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
-sprite_frames = SubResource("SpriteFrames_player")
+[node name="Shape" type="CollisionShape2D" parent="." unique_id=1816118415]
+position = Vector2(0, -62)
+shape = SubResource("body")
+
+[node name="Body" type="Node2D" parent="." unique_id=1138227109]
+
+[node name="Sprite" type="AnimatedSprite2D" parent="Body" unique_id=928368389]
+sprite_frames = SubResource("frames")
 animation = &"idle"
+offset = Vector2(0, -128)
 
-[node name="Camera2D" type="Camera2D" parent="."]
-position_smoothing_enabled = true
+[node name="StarSparks" type="CPUParticles2D" parent="." unique_id=1805432241]
+position = Vector2(0, -64)
+emitting = false
+amount = 14
+texture = ExtResource("spark")
+lifetime = 0.6
+emission_shape = 3
+emission_rect_extents = Vector2(36, 56)
+gravity = Vector2(0, -160)
+scale_amount_min = 0.5
+scale_amount_curve = ExtResource("shrink")
+color = Color(1, 0.8, 0.2, 1)
+
+[node name="Touch" type="Area2D" parent="." unique_id=1445064517]
+collision_layer = 0
+collision_mask = 4
+monitorable = false
+
+[node name="Shape" type="CollisionShape2D" parent="Touch" unique_id=719524956]
+position = Vector2(0, -60)
+shape = SubResource("touch")
