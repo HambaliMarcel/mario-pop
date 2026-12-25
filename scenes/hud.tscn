@@ -1,0 +1,138 @@
+[gd_scene format=3 uid="uid://cl1oliqi6kh7m"]
+
+[ext_resource type="Texture2D" uid="uid://skwn4fj6q4x4" path="res://assets/game/ui/coin.png" id="coin"]
+[ext_resource type="Texture2D" uid="uid://bux0fntyvll5b" path="res://assets/game/ui/gem_empty.png" id="gem_empty"]
+[ext_resource type="Texture2D" uid="uid://c5atw0jjwhvoa" path="res://assets/game/ui/heart.png" id="heart"]
+[ext_resource type="Script" uid="uid://d3cmt5r0c2lox" path="res://scripts/hud.gd" id="script"]
+[ext_resource type="Texture2D" uid="uid://gt3h8r8n5aaa" path="res://assets/game/ui/star.png" id="star"]
+[ext_resource type="Theme" uid="uid://bqe6cpdjxf2r1" path="res://assets/game/ui/theme.tres" id="theme"]
+
+[node name="Hud" type="CanvasLayer" unique_id=1117569951]
+script = ExtResource("script")
+
+[node name="Left" type="VBoxContainer" parent="." unique_id=1266823694]
+offset_left = 24.0
+offset_top = 18.0
+theme = ExtResource("theme")
+
+[node name="Hearts" type="HBoxContainer" parent="Left" unique_id=1143266236]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Heart1" type="TextureRect" parent="Left/Hearts" unique_id=736936352]
+custom_minimum_size = Vector2(46, 46)
+layout_mode = 2
+texture = ExtResource("heart")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Heart2" type="TextureRect" parent="Left/Hearts" unique_id=1923433136]
+custom_minimum_size = Vector2(46, 46)
+layout_mode = 2
+texture = ExtResource("heart")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Heart3" type="TextureRect" parent="Left/Hearts" unique_id=1418375805]
+custom_minimum_size = Vector2(46, 46)
+layout_mode = 2
+texture = ExtResource("heart")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Row" type="HBoxContainer" parent="Left" unique_id=716062131]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Coin" type="TextureRect" parent="Left/Row" unique_id=505645347]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+texture = ExtResource("coin")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Coins" type="Label" parent="Left/Row" unique_id=1993863083]
+custom_minimum_size = Vector2(56, 0)
+layout_mode = 2
+theme_type_variation = &"HudLabel"
+text = "0"
+
+[node name="Gems" type="HBoxContainer" parent="Left/Row" unique_id=359358608]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="Gem1" type="TextureRect" parent="Left/Row/Gems" unique_id=926961476]
+custom_minimum_size = Vector2(38, 38)
+layout_mode = 2
+texture = ExtResource("gem_empty")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Gem2" type="TextureRect" parent="Left/Row/Gems" unique_id=1223236048]
+custom_minimum_size = Vector2(38, 38)
+layout_mode = 2
+texture = ExtResource("gem_empty")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Gem3" type="TextureRect" parent="Left/Row/Gems" unique_id=1197120422]
+custom_minimum_size = Vector2(38, 38)
+layout_mode = 2
+texture = ExtResource("gem_empty")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Star" type="HBoxContainer" parent="Left" unique_id=967293344]
+visible = false
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="Left/Star" unique_id=1137768448]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+texture = ExtResource("star")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Bar" type="ProgressBar" parent="Left/Star" unique_id=1644627232]
+custom_minimum_size = Vector2(140, 18)
+layout_mode = 2
+size_flags_vertical = 4
+max_value = 1.0
+step = 0.0
+show_percentage = false
+
+[node name="Right" type="VBoxContainer" parent="." unique_id=1178966452]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -24.0
+offset_top = 14.0
+offset_right = -24.0
+grow_horizontal = 0
+theme = ExtResource("theme")
+theme_override_constants/separation = -6
+
+[node name="Time" type="Label" parent="Right" unique_id=1391614230]
+layout_mode = 2
+theme_type_variation = &"HudLabel"
+theme_override_font_sizes/font_size = 46
+text = "0:00"
+horizontal_alignment = 2
+
+[node name="Score" type="Label" parent="Right" unique_id=1501085289]
+layout_mode = 2
+theme_type_variation = &"HudLabel"
+theme_override_font_sizes/font_size = 28
+text = "0"
+horizontal_alignment = 2
+
+[node name="Title" type="Label" parent="." unique_id=1944211612]
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 150.0
+grow_horizontal = 2
+theme = ExtResource("theme")
+theme_type_variation = &"HudLabel"
+theme_override_constants/outline_size = 18
+theme_override_font_sizes/font_size = 64
+horizontal_alignment = 1

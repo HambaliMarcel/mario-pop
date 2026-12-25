@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://jm8wog46y1d7"]
+
+[ext_resource type="Script" uid="uid://b14vjll8se2uo" path="res://scripts/background.gd" id="background"]
+[ext_resource type="Script" uid="uid://drm15qv3yk0i" path="res://scripts/level_camera.gd" id="camera"]
+[ext_resource type="PackedScene" uid="uid://cl1oliqi6kh7m" path="res://scenes/hud.tscn" id="hud"]
+[ext_resource type="PackedScene" uid="uid://dit5n4nrl22i7" path="res://scenes/pause_menu.tscn" id="pause_menu"]
+[ext_resource type="PackedScene" uid="uid://boe2hlmwvr3qn" path="res://scenes/player.tscn" id="player"]
+[ext_resource type="PackedScene" uid="uid://c80vwu3kjyi13" path="res://scenes/result_panel.tscn" id="result_panel"]
+[ext_resource type="Script" uid="uid://ckxeve0yaggia" path="res://scripts/level.gd" id="script"]
+
+[sub_resource type="WorldBoundaryShape2D" id="left"]
+normal = Vector2(1, 0)
+
+[sub_resource type="WorldBoundaryShape2D" id="right"]
+normal = Vector2(-1, 0)
+
+[node name="Level" type="Node2D" unique_id=655766395]
+script = ExtResource("script")
+
+[node name="Background" type="Node2D" parent="." unique_id=862178365]
+z_index = -2
+script = ExtResource("background")
+
+[node name="World" type="Node2D" parent="." unique_id=1506943428]
+
+[node name="Player" parent="." unique_id=774028921 instance=ExtResource("player")]
+
+[node name="Walls" type="StaticBody2D" parent="." unique_id=2128541055]
+collision_mask = 0
+
+[node name="Left" type="CollisionShape2D" parent="Walls" unique_id=1824511573]
+shape = SubResource("left")
+
+[node name="Right" type="CollisionShape2D" parent="Walls" unique_id=39005573]
+shape = SubResource("right")
+
+[node name="Camera" type="Camera2D" parent="." unique_id=834888907]
+zoom = Vector2(0.5, 0.5)
+process_callback = 0
+script = ExtResource("camera")
+
+[node name="Hud" parent="." unique_id=93033433 instance=ExtResource("hud")]
+
+[node name="PauseMenu" parent="." unique_id=2073849757 instance=ExtResource("pause_menu")]
+
+[node name="ResultPanel" parent="." unique_id=369756345 instance=ExtResource("result_panel")]
