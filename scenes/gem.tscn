@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://5snnp12u4o54"]
+
+[ext_resource type="Texture2D" uid="uid://c4xwxbc8pu1te" path="res://assets/game/items/gemBlue.png" id="gem"]
+[ext_resource type="Script" uid="uid://48bnny104tj0" path="res://scripts/pickup.gd" id="script"]
+
+[sub_resource type="CircleShape2D" id="shape"]
+radius = 70.0
+
+[node name="Gem" type="Area2D" unique_id=1498460663]
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("script")
+kind = "gem"
+glow = Color(0.5, 0.85, 1, 1)
+
+[node name="Shape" type="CollisionShape2D" parent="." unique_id=1518877003]
+position = Vector2(0, -64)
+shape = SubResource("shape")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1936739203]
+position = Vector2(0, -64)
+texture = ExtResource("gem")

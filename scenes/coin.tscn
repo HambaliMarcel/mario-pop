@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://y3wo30hkmhaw"]
+
+[ext_resource type="Texture2D" uid="uid://jfc0ht0qo7aa" path="res://assets/game/items/coinGold.png" id="coin"]
+[ext_resource type="Script" uid="uid://48bnny104tj0" path="res://scripts/pickup.gd" id="script"]
+
+[sub_resource type="CircleShape2D" id="shape"]
+radius = 64.0
+
+[node name="Coin" type="Area2D" unique_id=645530724]
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("script")
+spins = true
+glow = Color(1, 0.86, 0.3, 1)
+
+[node name="Shape" type="CollisionShape2D" parent="." unique_id=66543949]
+position = Vector2(0, -64)
+shape = SubResource("shape")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1262650984]
+position = Vector2(0, -64)
+texture = ExtResource("coin")

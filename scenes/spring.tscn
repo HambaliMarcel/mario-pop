@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://comqf5ic18wfj"]
+
+[ext_resource type="Texture2D" uid="uid://b5kim7ke853r3" path="res://assets/game/items/spring.png" id="pressed"]
+[ext_resource type="Script" uid="uid://62mtjebrum4q" path="res://scripts/spring.gd" id="script"]
+
+[sub_resource type="RectangleShape2D" id="shape"]
+size = Vector2(92, 40)
+
+[node name="Spring" type="Area2D" unique_id=1652313872]
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("script")
+
+[node name="Shape" type="CollisionShape2D" parent="." unique_id=873175426]
+position = Vector2(0, -20)
+shape = SubResource("shape")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1982890154]
+texture = ExtResource("pressed")
+offset = Vector2(0, -64)

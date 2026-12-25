@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://dutjajoy608kr"]
+
+[ext_resource type="Texture2D" uid="uid://ctl7hiracn4an" path="res://assets/game/items/flagBlue_down.png" id="down"]
+[ext_resource type="Script" uid="uid://dyelc1ujk4bk4" path="res://scripts/checkpoint.gd" id="script"]
+[ext_resource type="Texture2D" uid="uid://it4xbm6y8xk6" path="res://assets/game/items/flagBlue1.png" id="up1"]
+[ext_resource type="Texture2D" uid="uid://b8onkfu1hq2wa" path="res://assets/game/items/flagBlue2.png" id="up2"]
+
+[sub_resource type="RectangleShape2D" id="shape"]
+size = Vector2(70, 384)
+
+[sub_resource type="SpriteFrames" id="frames"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("down")
+}],
+"loop": 1,
+"name": &"down",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("up1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("up2")
+}],
+"loop": 1,
+"name": &"up",
+"speed": 4.0
+}]
+
+[node name="Checkpoint" type="Area2D" unique_id=1479112597]
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("script")
+
+[node name="Shape" type="CollisionShape2D" parent="." unique_id=1227274733]
+position = Vector2(0, -192)
+shape = SubResource("shape")
+
+[node name="Flag" type="AnimatedSprite2D" parent="." unique_id=294558762]
+sprite_frames = SubResource("frames")
+animation = &"down"
+offset = Vector2(56, -64)

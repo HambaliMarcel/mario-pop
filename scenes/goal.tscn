@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://b6gqjrygoj6ho"]
+
+[ext_resource type="Texture2D" uid="uid://b70aab2y6kkfi" path="res://assets/game/items/flagGreen1.png" id="flag1"]
+[ext_resource type="Texture2D" uid="uid://bbbusmdijink2" path="res://assets/game/items/flagGreen2.png" id="flag2"]
+[ext_resource type="Script" uid="uid://dpvccumhqy3hb" path="res://scripts/goal.gd" id="script"]
+
+[sub_resource type="RectangleShape2D" id="shape"]
+size = Vector2(70, 768)
+
+[sub_resource type="SpriteFrames" id="frames"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("flag1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("flag2")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 4.0
+}]
+
+[node name="Goal" type="Area2D" unique_id=1511721660]
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("script")
+
+[node name="Shape" type="CollisionShape2D" parent="." unique_id=826625188]
+position = Vector2(0, -384)
+shape = SubResource("shape")
+
+[node name="Flag" type="AnimatedSprite2D" parent="." unique_id=652556778]
+scale = Vector2(1.7, 1.7)
+sprite_frames = SubResource("frames")
+autoplay = "default"
+offset = Vector2(56, -64)

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bgliyqt411gym"]
+
+[ext_resource type="Script" uid="uid://48bnny104tj0" path="res://scripts/pickup.gd" id="script"]
+[ext_resource type="Texture2D" uid="uid://bwbg5wluqa27e" path="res://assets/game/items/star.png" id="star"]
+
+[sub_resource type="CircleShape2D" id="shape"]
+radius = 70.0
+
+[node name="Star" type="Area2D" unique_id=657954359]
+collision_layer = 4
+collision_mask = 0
+monitoring = false
+script = ExtResource("script")
+kind = "star"
+glow = Color(1, 0.8, 0.2, 1)
+
+[node name="Shape" type="CollisionShape2D" parent="." unique_id=1766518677]
+position = Vector2(0, -64)
+shape = SubResource("shape")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=40921406]
+position = Vector2(0, -64)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("star")

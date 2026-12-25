@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://wlxjjeycgue5"]
+
+[ext_resource type="Script" uid="uid://chxtincg32dqp" path="res://scripts/hint.gd" id="script"]
+[ext_resource type="Theme" uid="uid://bqe6cpdjxf2r1" path="res://assets/game/ui/theme.tres" id="theme"]
+
+[node name="Hint" type="Node2D" unique_id=1303316399]
+script = ExtResource("script")
+
+[node name="Sign" type="HBoxContainer" parent="." unique_id=1558801026]
+offset_top = -64.0
+offset_bottom = -64.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("theme")
+theme_override_constants/separation = 24
+
+[node name="Keys" type="HBoxContainer" parent="Sign" unique_id=46051956]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="First" type="Label" parent="Sign/Keys" unique_id=235972857]
+layout_mode = 2
+theme_type_variation = &"KeyCap"
+
+[node name="Second" type="Label" parent="Sign/Keys" unique_id=1563661242]
+layout_mode = 2
+theme_type_variation = &"KeyCap"
+
+[node name="Pad" type="Control" parent="Sign" unique_id=1301345115]
+visible = false
+custom_minimum_size = Vector2(104, 104)
+layout_mode = 2
+
+[node name="Word" type="Label" parent="Sign" unique_id=858578928]
+layout_mode = 2
+theme_type_variation = &"WorldLabel"

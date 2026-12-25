@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://obus5dsf2nm0"]
+
+[ext_resource type="Texture2D" uid="uid://dbeolw8j0vw35" path="res://assets/game/items/bridgeA.png" id="logs"]
+[ext_resource type="Script" uid="uid://ctl1n75gx7pqk" path="res://scripts/falling_logs.gd" id="script"]
+
+[sub_resource type="RectangleShape2D" id="shape"]
+size = Vector2(128, 40)
+
+[node name="FallingLogs" type="StaticBody2D" unique_id=1198456930]
+collision_mask = 0
+script = ExtResource("script")
+
+[node name="Shape" type="CollisionShape2D" parent="." unique_id=754640706]
+position = Vector2(0, -108)
+shape = SubResource("shape")
+one_way_collision = true
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1848451223]
+position = Vector2(0, -105)
+texture = ExtResource("logs")
+offset = Vector2(0, 41)

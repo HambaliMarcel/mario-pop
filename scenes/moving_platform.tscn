@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://qrupyw57nboj"]
+
+[ext_resource type="Texture2D" uid="uid://kh14cxue25us" path="res://assets/game/items/bridgeB.png" id="plank"]
+[ext_resource type="Script" uid="uid://yb78iqtva44c" path="res://scripts/moving_platform.gd" id="script"]
+
+[sub_resource type="RectangleShape2D" id="shape"]
+size = Vector2(256, 36)
+
+[node name="MovingPlatform" type="Node2D" unique_id=409101058]
+script = ExtResource("script")
+
+[node name="Deck" type="AnimatableBody2D" parent="." unique_id=1693382272]
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape2D" parent="Deck" unique_id=1384148186]
+position = Vector2(0, 18)
+shape = SubResource("shape")
+one_way_collision = true
+
+[node name="Left" type="Sprite2D" parent="Deck" unique_id=1457460629]
+position = Vector2(-64, 64)
+texture = ExtResource("plank")
+
+[node name="Right" type="Sprite2D" parent="Deck" unique_id=1360629159]
+position = Vector2(64, 64)
+texture = ExtResource("plank")
